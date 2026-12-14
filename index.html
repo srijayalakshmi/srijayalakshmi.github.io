@@ -28,64 +28,138 @@
     }
 
     .container {
-      max-width: 780px;
+      max-width: 1020px;
       margin: 0 auto;
-      padding: 2.5rem 1.25rem 4rem;
+      padding: 1.75rem 1.5rem 4rem;
     }
 
-    header {
+    /* Top bar: brand on left, page links on top right */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-bottom: 1.15rem;
+      margin-bottom: 2.25rem;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 1.5rem;
-      margin-bottom: 2rem;
     }
 
-    .name {
-      margin: 0 0 0.35rem;
-      font-size: 2rem;
-      line-height: 1.2;
-      color: var(--heading);
-    }
-
-    .role {
-      margin: 0 0 1rem;
+    .brand {
+      font-weight: 600;
       font-size: 1.05rem;
-      color: var(--muted);
+      color: var(--heading);
+      text-decoration: none;
     }
 
-    .links {
+    .topnav {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.75rem 1.25rem;
-      margin-bottom: 1rem;
+      gap: 1.35rem;
+      font-size: 0.95rem;
     }
 
-    .links a,
-    nav a {
-      color: var(--accent);
+    .topnav a {
+      color: var(--muted);
       text-decoration: none;
       font-weight: 500;
-      border-bottom: 1px solid transparent;
+      padding-bottom: 2px;
+      border-bottom: 1.5px solid transparent;
     }
 
-    .links a:hover,
-    nav a:hover {
+    .topnav a:hover,
+    .topnav a.active {
       color: var(--heading);
       border-bottom-color: var(--heading);
     }
 
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1.25rem;
-      font-size: 0.95rem;
+    /* Main 2-column academic layout */
+    .layout {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 2.5rem;
+      align-items: start;
     }
 
-    section {
-      margin-bottom: 2.25rem;
+    /* Left profile sidebar */
+    .sidebar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.35rem;
+    }
+
+    .profile-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 6px;
+      display: block;
+      margin-bottom: 1rem;
+      border: 1px solid var(--border);
+    }
+
+    .sidebar-name {
+      margin: 0 0 0.25rem;
+      font-size: 1.25rem;
+      line-height: 1.25;
+      color: var(--heading);
+    }
+
+    .sidebar-role {
+      margin: 0 0 0.9rem;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .personal-details {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.85rem;
+    }
+
+    .personal-details li {
+      margin-bottom: 0.5rem;
+      word-break: break-word;
+    }
+
+    .personal-details a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .personal-details a:hover {
+      color: var(--heading);
+      text-decoration: underline;
+    }
+
+    .cv-btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      padding: 0.55rem 0.85rem;
+      background: var(--heading);
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .cv-btn:hover {
+      background: var(--accent);
+    }
+
+    /* Right content column */
+    .content section {
+      margin-bottom: 2rem;
     }
 
     h2 {
-      margin: 0 0 0.85rem;
+      margin: 0 0 0.8rem;
       font-size: 1.25rem;
       color: var(--heading);
       border-bottom: 1px solid var(--border);
@@ -96,13 +170,22 @@
       margin: 0 0 0.9rem;
     }
 
-    ul {
+    ol.skills-list {
+      margin: 0;
+      padding-left: 1.35rem;
+    }
+
+    ol.skills-list li {
+      margin-bottom: 0.55rem;
+    }
+
+    ul.work-list {
       margin: 0;
       padding-left: 1.25rem;
     }
 
-    li {
-      margin-bottom: 0.55rem;
+    ul.work-list li {
+      margin-bottom: 0.6rem;
     }
 
     .meta {
@@ -110,74 +193,110 @@
       font-size: 0.92rem;
     }
 
+    a.inline-link {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a.inline-link:hover {
+      color: var(--heading);
+    }
+
     footer {
+      margin-top: 2.5rem;
       border-top: 1px solid var(--border);
       padding-top: 1.25rem;
       color: var(--muted);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 780px) {
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+      }
+
+      .profile-photo {
+        max-width: 240px;
+        aspect-ratio: 1 / 1;
+      }
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <header>
-      <h1 class="name">Srijayalakshmi Venkatesh (Srija)</h1>
-      <p class="role">M.S. in Economics · Ahmedabad University</p>
-
-      <div class="links">
-        <a href="files/Srijayalakshmi_CV.pdf">CV (PDF)</a>
-        <a href="https://srijayalakshmi.github.io/" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="mailto:srijayalakshmi.v@ahduni.edu.in">Email Academic</a>
-        <a href="mailto:srijayalakshmi.venkatesh@gmail.com">Email Personal</a>
-      </div>
-
-      <nav aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#research">Research &amp; Articles</a>
-        <a href="#skills">Skills &amp; Data</a>
-        <a href="#contact">Contact</a>
+    <header class="topbar">
+      <a class="brand" href="index.html">Srijayalakshmi Venkatesh</a>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="cv.html">CV</a>
+        <a href="research.html">Research &amp; Articles</a>
+        <a href="projects.html">Projects &amp; Code</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </header>
 
-    <main>
-      <section id="about">
-        <h2>About</h2>
-        <p>
-          Hello &amp; Namaste! My name is <strong>Srijayalakshmi Venkatesh (Srija)</strong>. I am currently
-          pursuing <strong>Master of Science (M.S.) in Economics</strong> at <strong>Ahmedabad University</strong>.
-          My academic journey is focused on learning and applying Economics fundamentals for research and policy,
-          with core interests in <strong>labour</strong>, <strong>development</strong>, and <strong>macroeconomics</strong>.
-        </p>
-      </section>
+    <div class="layout">
+      <aside class="sidebar" aria-label="Profile and personal details">
+        <img class="profile-photo" src="Srija.jpg" alt="Portrait of Srijayalakshmi Venkatesh (Srija)" />
+        <h1 class="sidebar-name">Srijayalakshmi Venkatesh (Srija)</h1>
+        <p class="sidebar-role">M.S. in Economics<br />Ahmedabad University</p>
 
-      <section id="research">
-        <h2>Research &amp; Articles</h2>
-        <ul>
-          <li>
-            <strong>Research Project / Article Title 1</strong>
-            <span class="meta">— Short summary of the empirical question, method, and finding.</span><br />
-            <a href="https://github.com/your-username/repo-1" target="_blank" rel="noopener noreferrer">Code / Repository</a>
-          </li>
-          <li>
-            <strong>Research Project / Article Title 2</strong>
-            <span class="meta">— Short summary of the empirical question, method, and finding.</span><br />
-            <a href="https://github.com/your-username/repo-2" target="_blank" rel="noopener noreferrer">Code / Repository</a>
-          </li>
+        <ul class="personal-details">
+          <li><strong>Academic:</strong> <a href="mailto:srijayalakshmi.v@ahduni.edu.in">srijayalakshmi.v@ahduni.edu.in</a></li>
+          <li><strong>Personal:</strong> <a href="mailto:srijayalakshmi.venkatesh@gmail.com">srijayalakshmi.venkatesh@gmail.com</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/srijayalakshmi" target="_blank" rel="noopener noreferrer">github.com/srijayalakshmi</a></li>
+          <li><strong>Site:</strong> <a href="https://srijayalakshmi.github.io/">srijayalakshmi.github.io</a></li>
         </ul>
-      </section>
 
-      <section id="skills">
-        <h2>Skills, Datasets &amp; Languages</h2>
-        <ul>
-          <li><strong>Software &amp; Programming:</strong> STATA, R, LaTeX; econometric and statistical scripting using AI-assisted code generation</li>
-          <li><strong>Datasets:</strong> CMIE CPHS, CMIE Industry Outlook, CMIE Prowess, RBI DBIE, PLFS, BIES, Bloomberg</li>
-          <li><strong>Languages:</strong> English (proficient), Hindi (bilingual proficiency), Tamil (native proficiency)</li>
-        </ul>
-      </section>
-    </main>
+        <a class="cv-btn" href="files/Srijayalakshmi_CV.pdf">Download CV (PDF)</a>
+      </aside>
+
+      <main class="content">
+        <section id="about">
+          <h2>About &amp; Research Interests</h2>
+          <p>
+            Hello &amp; Namaste! My name is <strong>Srijayalakshmi Venkatesh (Srija)</strong>. I am currently
+            pursuing <strong>Master of Science (M.S.) in Economics</strong> at <strong>Ahmedabad University</strong>.
+            My academic journey is focused on learning and applying Economics fundamentals for research and policy.
+          </p>
+          <p>
+            <strong>Core Research Interests:</strong> Labour economics, development economics, and macroeconomics.
+          </p>
+        </section>
+
+        <section id="skills">
+          <h2>My Skills</h2>
+          <ol class="skills-list">
+            <li><strong>Software &amp; Programming:</strong> STATA, R, LaTeX</li>
+            <li><strong>Datasets:</strong> CMIE CPHS, CMIE Industry Outlook, CMIE Prowess, RBI DBIE, PLFS, BIES, Bloomberg</li>
+            <li><strong>Languages:</strong> English (proficient), Hindi (bilingual proficiency), Tamil (native proficiency)</li>
+            <li><strong>AI Tools:</strong> Econometric/statistical software scripting using AI-assisted code generation</li>
+          </ol>
+        </section>
+
+        <section id="selected-work">
+          <h2>Selected Work</h2>
+          <ul class="work-list">
+            <li>
+              <strong>Research Project / Article Title 1</strong>
+              <span class="meta">— Brief note on empirical question, dataset, and key takeaway.</span><br />
+              <a class="inline-link" href="research.html">Read Summary</a> ·
+              <a class="inline-link" href="https://github.com/srijayalakshmi/repo-1" target="_blank" rel="noopener noreferrer">GitHub Code</a>
+            </li>
+            <li>
+              <strong>Research Project / Article Title 2</strong>
+              <span class="meta">— Brief note on empirical question, dataset, and key takeaway.</span><br />
+              <a class="inline-link" href="research.html">Read Summary</a> ·
+              <a class="inline-link" href="https://github.com/srijayalakshmi/repo-2" target="_blank" rel="noopener noreferrer">GitHub Code</a>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
 
     <footer>
-      <p>Srijayalakshmi Venkatesh · Hosted on GitHub Pages</p>
+      <p>Srijayalakshmi Venkatesh (Srija) · Hosted on GitHub Pages</p>
     </footer>
   </div>
 </body>
