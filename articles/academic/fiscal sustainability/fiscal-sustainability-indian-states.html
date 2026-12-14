@@ -1,1 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revenue Structures, Expenditure Patterns, and Fiscal Sustainability of Indian States — Srijayalakshmi Venkatesh</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #1e293b;
+      --muted: #475569;
+      --heading: #0f172a;
+      --accent: #334155;
+      --border: #e2e8f0;
+    }
 
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 1.75rem 1.5rem 4rem;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-bottom: 1.15rem;
+      margin-bottom: 2.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--heading);
+      text-decoration: none;
+    }
+
+    .topnav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.35rem;
+      font-size: 0.95rem;
+    }
+
+    .topnav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      padding-bottom: 2px;
+      border-bottom: 1.5px solid transparent;
+    }
+
+    .topnav a:hover,
+    .topnav a.active {
+      color: var(--heading);
+      border-bottom-color: var(--heading);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1.25rem;
+      font-size: 0.9rem;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      color: var(--heading);
+      text-decoration: underline;
+    }
+
+    article h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.75rem;
+      line-height: 1.3;
+      color: var(--heading);
+    }
+
+    .article-meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.75rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-meta a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    article h2 {
+      margin: 2.1rem 0 0.7rem;
+      font-size: 1.28rem;
+      color: var(--heading);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.3rem;
+    }
+
+    article h3 {
+      margin: 1.45rem 0 0.5rem;
+      font-size: 1.06rem;
+      color: var(--heading);
+    }
+
+    article p {
+      margin: 0 0 1rem;
+    }
+
+    article ol, article ul {
+      margin: 0 0 1.25rem;
+      padding-left: 1.4rem;
+    }
+
+    article li {
+      margin-bottom: 0.45rem;
+    }
+
+    /* Academic Tables */
+    .table-wrap {
+      margin: 1.5rem 0;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      text-align: right;
+    }
+
+    caption {
+      caption-side: top;
+      text-align: left;
+      font-weight: 600;
+      color: var(--heading);
+      margin-bottom: 0.5rem;
+      font-size: 0.96rem;
+    }
+
+    th, td {
+      padding: 0.5rem 0.65rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    thead th {
+      border-top: 2px solid var(--heading);
+      border-bottom: 1.5px solid var(--heading);
+      color: var(--heading);
+      font-weight: 600;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 2px solid var(--heading);
+    }
+
+    th:first-child, td:first-child {
+      text-align: left;
+    }
+
+    .codebook-table td, .codebook-table th {
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .se {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .table-note {
+      margin-top: 0.45rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Figures & Graphs */
+    .article-figure {
+      margin: 1.75rem 0;
+      padding: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .article-figure img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+
+    .article-figure figcaption {
+      margin-top: 0.65rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: left;
+    }
+
+    code {
+      background: var(--surface);
+      padding: 0.15rem 0.35rem;
+      border-radius: 4px;
+      font-size: 0.86rem;
+      border: 1px solid var(--border);
+    }
+
+    footer {
+      margin-top: 3rem;
+      border-top: 1px solid var(--border);
+      padding-top: 1.25rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="../../index.html">Srijayalakshmi Venkatesh</a>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="../../index.html">Home</a>
+        <a href="../../research_and_articles.html">Research & Articles</a>
+        <a class="active" href="../../academic_projects.html">Projects & Code</a>
+      </nav>
+    </header>
+
+    <a class="back-link" href="../../academic_projects.html">← Back to Academic Projects</a>
+
+    <article>
+      <h1>Revenue Structures, Expenditure Patterns, and Fiscal Sustainability of Indian States from 2018–19 to 2023–24</h1>
+      <div class="article-meta">
+        ECO 634: Public Economics · Ahmedabad University · April 26, 2026 ·
+        <a href="https://github.com/srijayalakshmi/ECO634_AU_Winter_2026_Project" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      </div>
+
+      <h2>1. Introduction</h2>
+      <p>
+        State governments in India account for roughly 60 per cent of combined general-government expenditure, making sub-national fiscal dynamics central to any assessment of India’s public finances. The dataset compiled via PRS India budget analyses for the fiscal years 2018–19 through 2023–24 spans three structurally distinct phases: a pre-pandemic baseline (2018–19 and 2019–20), the COVID-19 shock and its immediate fiscal aftermath (2020–21 to 2021–22), and an attempted recovery and consolidation period (2022–23 to 2023–24).
+      </p>
+      <p>
+        The analysis that follows uses an unbalanced panel of 23 states across 6 fiscal years, drawing on data compiled from PRS India and from the RBI Handbook of Indian Statistics. Section 2 examines how the composition of revenue receipts evolved. Section 3 analyses capital-expenditure trends and the revenue-capital mix. Section 4 assesses fiscal-deficit and debt-sustainability patterns. Charts accompany each section, generated in STATA and described below. Code for replication is hosted in the <a href="https://github.com/srijayalakshmi/ECO634_AU_Winter_2026_Project" target="_blank" rel="noopener noreferrer">project repository</a>.
+      </p>
+      <p>
+        The five focal states selected for the line charts are <strong>Maharashtra</strong> (West; large diversified economy), <strong>Tamil Nadu</strong> (South; industrialised), <strong>Uttar Pradesh</strong> (North; most populous), <strong>West Bengal</strong> (East; middle income), and <strong>Rajasthan</strong> (large, fiscally stressed). These five offer variation along the dimensions of regional location, income level, and fiscal health.
+      </p>
+
+      <h2>2. Revenue Structure and Its Change</h2>
+
+      <h3>2.1 Conceptual Background</h3>
+      <p>
+        Revenue receipts of Indian states flow from four broad sources: own-tax revenue (OTR), which includes state GST, excise, stamp duty and vehicle taxes; non-tax revenue (NTR), such as user fees and dividends from state public-sector enterprises; the state’s share of central taxes devolved under Finance Commission norms; and grants-in-aid from the Centre. The balance between OTR and central transfers is a key indicator of fiscal autonomy: a higher OTR share signals greater capacity to determine own spending priorities, while heavy reliance on central flows introduces vulnerability to policy changes at the Union level.
+      </p>
+      <p>
+        Table 1 reports unweighted mean revenue shares across the 23-state panel by year.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Table 1: Mean Revenue Shares by Year (2018–2023)</caption>
+          <thead>
+            <tr>
+              <th>Revenue Source (%)</th>
+              <th>2018</th>
+              <th>2019</th>
+              <th>2020</th>
+              <th>2021</th>
+              <th>2022</th>
+              <th>2023</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Own Tax Revenue Share (%)</td>
+              <td>42.84</td>
+              <td>42.47</td>
+              <td>45.91</td>
+              <td>42.09</td>
+              <td>32.57</td>
+              <td>37.34</td>
+              <td>39.91</td>
+            </tr>
+            <tr>
+              <td>Non-Tax Revenue Share (%)</td>
+              <td>9.05</td>
+              <td>8.24</td>
+              <td>8.07</td>
+              <td>7.73</td>
+              <td>6.90</td>
+              <td>8.52</td>
+              <td>8.09</td>
+            </tr>
+            <tr>
+              <td>Central Tax Share (%)</td>
+              <td>29.27</td>
+              <td>26.26</td>
+              <td>22.01</td>
+              <td>21.31</td>
+              <td>30.73</td>
+              <td>30.24</td>
+              <td>27.30</td>
+            </tr>
+            <tr>
+              <td>Central Grants Share (%)</td>
+              <td>18.84</td>
+              <td>23.04</td>
+              <td>24.01</td>
+              <td>28.86</td>
+              <td>29.80</td>
+              <td>23.90</td>
+              <td>24.70</td>
+            </tr>
+            <tr>
+              <td><strong>Observations</strong></td>
+              <td colspan="6" style="text-align: center;">(Total: 93)</td>
+              <td><strong>93</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Source: PRS India & RBI. Figures represent the unweighted mean share of total revenue receipts.</p>
+      </div>
+
+      <p>
+        Several findings stand out. First, the OTR share was remarkably stable at around 42–43 per cent in the pre-pandemic years, collapsed sharply to 32.6 per cent in 2022–23, and partially recovered to 37.3 per cent in 2023–24. The 2022–23 dip is puzzling at first glance—it corresponds to a post-pandemic recovery year in which nominal GSDP grew strongly—and likely reflects the full implementation of the GST compensation sunset clause, which ended monthly compensation payments to states in June 2022. For many states, GST compensation had been classified as own tax revenue or as part of the SGST pool; its disappearance mechanically reduced the OTR share.
+      </p>
+      <p>
+        Second, central grants expanded sharply, from 18.8 per cent in 2018–19 to a peak of 28.9 per cent in 2021–22 (and 29.8 per cent in 2022–23). This reflects the Union government’s use of conditional and unconditional grants as a counter-cyclical tool during the pandemic: the post-COVID capital expenditure push channelled through grants-in-aid (notably the Special Assistance to States for Capital Investment scheme, launched in 2020–21) raised the grants share dramatically.
+      </p>
+      <p>
+        Third, central tax devolution declined from 29.3 per cent in 2018–19 to 22.0 per cent in 2020–21 and 21.3 per cent in 2021–22 before recovering to around 30 per cent by 2022–24. The fall during 2020–21 and 2021–22 is largely explained by the compression of the Union’s own tax collections during COVID-19, which reduced the divisible pool even as Finance Commission (XV-FC) norms maintained each state’s percentage share.
+      </p>
+
+      <h3>2.2 Heterogeneity Analysis</h3>
+
+      <figure class="article-figure">
+        <img src="fiscal%20sustainability/graph_3_revenue_composition_maharashtra.png" alt="Stacked bar chart of Maharashtra revenue composition from 2018-19 to 2023-24" />
+        <figcaption>
+          <strong>Figure 1:</strong> Revenue composition of Maharashtra as shares of total revenue receipts, 2018–19 to 2023–24. Segments represent own tax revenue (navy), non-tax revenue (teal), central tax devolution (orange), and central grants (red). Note: 2021–22 is missing for Maharashtra in the dataset.
+        </figcaption>
+      </figure>
+
+      <p>
+        Figure 1 plots the stacked revenue composition for Maharashtra, the largest state economy. Several features stand out. Maharashtra finances over 60 per cent of receipts from own taxes throughout the period, reflecting its large urban formal economy. Non-tax revenue (the thin grey-green band) is minor but persistent. The orange band (central tax share) contracts visibly from 2018 to 2022 before recovering in 2023, consistent with the regression finding for the full panel. The red band (central grants) expands sharply in 2022–23 and then compresses, corresponding to the SACI inflows and their subsequent tapering. Maharashtra’s unusually high OTR share—roughly double the panel mean—underscores the strong correlation between economic development and fiscal autonomy in Indian federalism.
+      </p>
+
+      <h3>2.3 Regression Evidence</h3>
+      <p>
+        Table 2 reports two fixed-effects regressions with year dummies (relative to the 2018–19 baseline), controlling for state fixed effects, with robust standard errors.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Table 2: Impact on Tax due to COVID</caption>
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>(1) Own Tax Share</th>
+              <th>(2) Central Tax Share</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Year: 2018 (Base)</td>
+              <td>0.000<span class="se">(.)</span></td>
+              <td>0.000<span class="se">(.)</span></td>
+            </tr>
+            <tr>
+              <td>Year: 2019</td>
+              <td>-0.364<span class="se">(0.627)</span></td>
+              <td>-3.014***<span class="se">(0.843)</span></td>
+            </tr>
+            <tr>
+              <td>Year: 2020</td>
+              <td>-0.337<span class="se">(1.221)</span></td>
+              <td>-6.605***<span class="se">(0.977)</span></td>
+            </tr>
+            <tr>
+              <td>Year: 2021</td>
+              <td>-0.314<span class="se">(1.599)</span></td>
+              <td>-9.079***<span class="se">(1.260)</span></td>
+            </tr>
+            <tr>
+              <td>Year: 2022</td>
+              <td>0.244<span class="se">(0.790)</span></td>
+              <td>-5.224***<span class="se">(1.274)</span></td>
+            </tr>
+            <tr>
+              <td>Year: 2023</td>
+              <td>2.767***<span class="se">(0.862)</span></td>
+              <td>-3.197**<span class="se">(1.256)</span></td>
+            </tr>
+            <tr>
+              <td>Constant</td>
+              <td>39.351***<span class="se">(0.640)</span></td>
+              <td>31.563***<span class="se">(0.793)</span></td>
+            </tr>
+            <tr>
+              <td>Observations</td>
+              <td>93</td>
+              <td>93</td>
+            </tr>
+            <tr>
+              <td>Within R<sup>2</sup></td>
+              <td>0.221</td>
+              <td>0.529</td>
+            </tr>
+            <tr>
+              <td>State Fixed Effects</td>
+              <td>Yes</td>
+              <td>Yes</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Standard errors in parentheses. * p < 0.10, ** p < 0.05, *** p < 0.01.</p>
+      </div>
+
+      <p>
+        The results are striking and asymmetric across the two revenue sources. For own-tax revenue (column 1), none of the year dummies up to 2022 are statistically significant. The own-tax share remained remarkably stable relative to its state-specific baseline across the first five years of the panel; the first significant deviation comes only in 2023, when the coefficient of +2.8 percentage points suggests an uptick relative to the 2018–19 baseline as GST revenues matured. This finding implies that the aggregate fluctuation in OTR share seen in Table 1 is largely a compositional effect driven by the rise in central transfers, not a genuine erosion of states’ own-tax capacity.
+      </p>
+      <p>
+        For central tax devolution (column 2), the year effects are large, negative, and precisely estimated throughout the sample. Devolution’s share fell by 3.0 percentage points in 2019–20, 6.6 points in 2020–21, and reached a trough of 9.1 points below baseline in 2021–22—a consequence of the contracted Union divisible pool during the pandemic. The partial recovery in 2022–24 (coefficients of -5.2 and -3.2 respectively) confirms that devolution had not fully normalised by the end of the sample period.
+      </p>
+
+      <h2>3. Expenditure Patterns and Revenue-Capital Mix</h2>
+
+      <h3>3.1 Conceptual Background</h3>
+      <p>
+        Capital expenditure (capex) builds physical assets—roads, irrigation works, buildings, equipment—and is generally considered more growth-enhancing than revenue expenditure, which covers salaries, pensions, interest payments and subsidies. A rising share of capex in total spending is taken as a signal of improving expenditure quality. The XV Finance Commission and successive Union Budget statements have repeatedly emphasised raising this ratio at both the Union and state levels, with the SACI scheme providing direct incentive grants to states willing to accelerate capital outlays.
+      </p>
+
+      <h3>3.2 Heterogeneity Analysis</h3>
+      <p>
+        Figure 2 shows state-level capex share trajectories for the five focal states. West Bengal (purple) begins as the highest-capex state in the sample (29.4 per cent in 2018–19) and maintains that position through 2021–22, but the sharp decline in 2022–23 and 2023–24 to around 11.4 per cent by 2023–24 is dramatic. Uttar Pradesh (green) records the largest absolute spike in 2021–22 (28.2 per cent) before falling to 22.5 per cent in 2022–23. Rajasthan and Maharashtra both collapse below 15 per cent in the post-SACI period. Tamil Nadu is the only focal state to show relative stability at around 19–21 per cent, which is consistent with its stronger own-tax base reducing its dependence on Union grants.
+      </p>
+
+      <figure class="article-figure">
+        <img src="fiscal%20sustainability/graph_4_capex_share_states.png" alt="Line chart of Capital Expenditure Share for 5 selected states from 2018-19 to 2023-24" />
+        <figcaption>
+          <strong>Figure 2:</strong> Capital expenditure as a percentage of total expenditure for five focal states, 2018–19 to 2023–24. Missing data points mean the state-year cell was unavailable in the PRS India records. Generated in STATA.
+        </figcaption>
+      </figure>
+
+      <p>
+        The broader panel picture is shown in Figure 3, which plots all 23 states. The top outlier (the green line, identified as Punjab in the <code>xtline</code> overlay of Assam/Punjab) reaches 44 per cent in 2019–20 before declining. The general rightward downtrend across nearly all state lines after 2021 confirms the regression result.
+      </p>
+      <p>
+        Figure 4 (scatter plot) shows no systematic cross-sectional relationship between log per-capita GSDP and the capex share: the cloud is diffuse, consistent with the fixed-effects regression finding that development level does not robustly predict capex allocation once state fixed effects are controlled for.
+      </p>
+
+      <figure class="article-figure">
+        <img src="fiscal%20sustainability/graph_1_xtline_capex_all.png" alt="Line chart of CapEx share across all 23 Indian states from 2018-19 to 2023-24" />
+        <figcaption>
+          <strong>Figure 3:</strong> Capital expenditure share (% of total expenditure) for all 23 states in the panel, 2018–19 to 2023–24. Each line is one state. The legend groups two states per colour due to the large number of states. The broad downtrend after 2021–22 is visible across nearly all lines. Generated in STATA.
+        </figcaption>
+      </figure>
+
+      <figure class="article-figure">
+        <img src="fiscal%20sustainability/graph_5_capex_vs_pcgsdp.png" alt="Scatter plot of CapEx share versus log per-capita GSDP" />
+        <figcaption>
+          <strong>Figure 4:</strong> Scatter plot of capital expenditure share (%) against log per-capita GSDP (current prices) across all state-year observations. No strong cross-sectional relationship is visible, consistent with the fixed-effects regression result. Each dot is one state-year observation. Generated in STATA.
+        </figcaption>
+      </figure>
+
+      <h3>3.3 Regression Evidence</h3>
+      <p>
+        Table 3 reports two fixed-effects specifications: column (1) includes year dummies; column (2) uses a simple post-2021 binary indicator.
+      </p>
+      <p>
+        The year-effects specification (column 1) confirms that the 2021–22 spike (+3.0 pp, significant at 1 per cent) and the subsequent collapse in 2022–23 (-7.8 pp) and 2023–24 (-10.4 pp) are both statistically and economically large, relative to state-specific baselines. The 2019–20 and 2020–21 year dummies are small and insignificant: the pre-pandemic capex share was stable once state fixed effects are absorbed. Column (2) summarises the structural break: the post-2021 dummy is negative and significant (-4.3 pp, <em>p</em> < 0.05), indicating that the capex share fell sharply and systematically across states once SACI flows began to taper. This is one of the starkest findings of the analysis: the pandemic-era capex push was not durable.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Table 3: Impact on Capital Expenditure due to COVID</caption>
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>(1) Year Effects</th>
+              <th>(2) Post-COVID Trend</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Fiscal year start = 2018 (Base)</td>
+              <td>0.000<span class="se">(.)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Fiscal year start = 2019</td>
+              <td>-0.615<span class="se">(1.017)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Fiscal year start = 2020</td>
+              <td>-0.661<span class="se">(0.821)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Fiscal year start = 2021</td>
+              <td>3.003***<span class="se">(0.876)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Fiscal year start = 2022</td>
+              <td>-7.810***<span class="se">(2.120)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Fiscal year start = 2023</td>
+              <td>-10.446***<span class="se">(2.927)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><code>post2021</code></td>
+              <td></td>
+              <td>-4.306**<span class="se">(1.748)</span></td>
+            </tr>
+            <tr>
+              <td>Constant</td>
+              <td>24.118***<span class="se">(0.896)</span></td>
+              <td>23.040***<span class="se">(0.817)</span></td>
+            </tr>
+            <tr>
+              <td>Observations</td>
+              <td>77</td>
+              <td>77</td>
+            </tr>
+            <tr>
+              <td>Within R<sup>2</sup></td>
+              <td>0.527</td>
+              <td>0.134</td>
+            </tr>
+            <tr>
+              <td>State Fixed Effects</td>
+              <td>Yes</td>
+              <td>Yes</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Standard errors in parentheses. * p < 0.10, ** p < 0.05, *** p < 0.01.</p>
+      </div>
+
+      <h2>4. Fiscal Deficit and Debt Sustainability</h2>
+
+      <h3>4.1 Conceptual Background</h3>
+      <p>
+        The Fiscal Responsibility and Budget Management Act (FRBM) and its state-level analogues prescribe a fiscal deficit ceiling of 3 per cent of GSDP. The XV Finance Commission relaxed this to 4 per cent for 2020–21 and 2021–22 as a pandemic concession, with additional headroom of 0.5 percentage points for states undertaking specific power-sector reforms. Persistent breach of the ceiling is concerning because it accumulates debt and, if the primary deficit is positive and the interest rate exceeds the growth rate, can trigger an explosive debt-to-GSDP path.
+      </p>
+
+      <h3>4.2 Fiscal Trajectories of Select States</h3>
+      <p>
+        Maharashtra stands out as the most fiscally disciplined large state. Its deficit was just 0.9 per cent of GSDP in 2018–19, temporarily breached 3 per cent during COVID-19 (3.4 per cent in 2020–21), and consolidated to 2.6–2.8 per cent in 2022–24, comfortably within the FRBM ceiling. Its large and diversified own-tax base provides significant fiscal buffer. As Figure 5 shows, Maharashtra (blue) is the only focal state to track mostly below the dashed 3 per cent reference line.
+      </p>
+      <p>
+        Uttar Pradesh records near-zero deficits in 2020–21 and 2021–22, a striking result which likely reflects the large quantum of capital grants received (appearing as revenue on the grants side) combined with a conservative fiscal reporting posture. By 2022–23 and 2023–24 the deficit converges to the FRBM ceiling at around 3.1–3.5 per cent. Karnataka (average 1.78 per cent), Odisha (1.71 per cent), Bihar (1.08 per cent), and Assam (1.25 per cent) also maintain averages well below 3 per cent, reflecting either strong revenue mobilisation or disciplined expenditure management.
+      </p>
+      <p>
+        Rajasthan is the most fiscally stressed focal state. Its deficit has never fallen below 3 per cent in the sample, averaged 4.52 per cent over the six years, and peaked at 5.8 per cent in 2020–21. The proximate causes are structural: a large agricultural subsidy commitment, a bloated payroll under the old pension scheme (reinstated in 2022), an oversized interest burden from legacy debt, and cyclical exposure to monsoon failure. By 2023–24 the deficit had only moderated to 4.1 per cent—still materially above the FRBM ceiling even after the pandemic-era relaxation had ended.
+      </p>
+      <p>
+        West Bengal averaged 3.82 per cent and remained above 3 per cent from 2019–20 onwards. Its elevated interest burden—a legacy of decades of primary deficits—crowds out both social and capital spending, creating a debt trap that is difficult to escape without either a large revenue windfall or sustained central restructuring support.
+      </p>
+
+      <figure class="article-figure">
+        <img src="fiscal%20sustainability/graph_6_fiscal_deficit_states.png" alt="Line chart of Fiscal Deficit as percentage of GSDP for 5 selected states" />
+        <figcaption>
+          <strong>Figure 5:</strong> Fiscal deficit as a percentage of GSDP for five focal states, 2018–19 to 2023–24. The dashed grey horizontal line is the 3 per cent FRBM ceiling (relaxed to 4 per cent for 2020–21 and 2021–22). Generated in STATA.
+        </figcaption>
+      </figure>
+
+      <p>
+        Among the broader panel, the north-eastern special-category states present the starkest numbers: Arunachal Pradesh (average 9.0 per cent), Nagaland (6.3 per cent), Mizoram (6.3 per cent), and Manipur (5.9 per cent). These must be interpreted with caution: GSDP bases are small, so even modest nominal shortfalls translate to large percentages. Additionally, central guarantees on state borrowings and higher Finance Commission grants partially mitigate the sustainability risk. Nevertheless, the rising trajectory visible in Figure 6 (particularly the pink line, Meghalaya/Arunachal Pradesh pair, which surges above 9 per cent by 2023–24) warrants close monitoring.
+      </p>
+
+      <figure class="article-figure">
+        <img src="fiscal%20sustainability/graph_2_xtline_fd_all.png" alt="Line chart of Fiscal Deficit as percentage of GSDP across all 23 states" />
+        <figcaption>
+          <strong>Figure 6:</strong> Fiscal deficit as a percentage of GSDP for all 23 states in the panel, 2018–19 to 2023–24. The north-eastern states (particularly the pink/crimson line reaching above 9 per cent by 2023–24) stand out as outliers. Generated in STATA.
+        </figcaption>
+      </figure>
+
+      <h3>4.3 Regression Evidence</h3>
+      <p>
+        Table 4 reports a fixed-effects regression of the fiscal deficit ratio on year dummies, log per-capita GSDP, and a COVID-years dummy.
+      </p>
+      <p>
+        The most notable result is the selectivity of temporal effects. Only the 2020–21 year dummy is statistically significant (+1.5 percentage points relative to 2018–19 baseline, <em>p</em> < 0.01), capturing the well-documented fiscal blow of the pandemic year: revenue receipts collapsed while social-protection spending surged and capital grants from the Centre were drawn down. In subsequent years (2021–22 onwards), the year coefficients are positive but statistically indistinguishable from zero, suggesting that the post-pandemic fiscal consolidation was neither uniform nor significantly different from the pre-pandemic baseline once state fixed effects are absorbed. The insignificance of log per-capita GSDP is consistent with the panel being dominated by within-state variation, with the between-state income-deficit gradient absorbed by the state fixed effects.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Table 4: Fiscal Deficit</caption>
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>(1) Fiscal Deficit (% GSDP)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Fiscal year start = 2018 (Base)</td>
+              <td>0.000<span class="se">(.)</span></td>
+            </tr>
+            <tr>
+              <td>Fiscal year start = 2019</td>
+              <td>0.562<span class="se">(0.327)</span></td>
+            </tr>
+            <tr>
+              <td>Fiscal year start = 2020</td>
+              <td>1.516***<span class="se">(0.347)</span></td>
+            </tr>
+            <tr>
+              <td>Fiscal year start = 2021</td>
+              <td>1.020<span class="se">(0.801)</span></td>
+            </tr>
+            <tr>
+              <td>Fiscal year start = 2022</td>
+              <td>0.600<span class="se">(1.265)</span></td>
+            </tr>
+            <tr>
+              <td>Fiscal year start = 2023</td>
+              <td>0.450<span class="se">(1.694)</span></td>
+            </tr>
+            <tr>
+              <td>Log Per-Capita GSDP</td>
+              <td>0.515<span class="se">(4.174)</span></td>
+            </tr>
+            <tr>
+              <td>COVID years (2020–21 & 2021–22)</td>
+              <td>0.000<span class="se">(.)</span></td>
+            </tr>
+            <tr>
+              <td>Constant</td>
+              <td>-3.005<span class="se">(50.563)</span></td>
+            </tr>
+            <tr>
+              <td>Observations</td>
+              <td>75</td>
+            </tr>
+            <tr>
+              <td>State Fixed Effects</td>
+              <td>Yes</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Standard errors in parentheses. * p < 0.10, ** p < 0.05, *** p < 0.01.</p>
+      </div>
+
+      <h2>5. Conclusion</h2>
+      <p>
+        Three broad conclusions emerge from this analysis of 23 Indian states over six fiscal years.
+      </p>
+      <p>
+        <strong>First, revenue structures shifted materially, but the own-tax share proved more resilient than it first appears.</strong> The regression results show that own-tax shares, controlling for state fixed effects, did not fall significantly during the pandemic years; the apparent decline in aggregate own-tax shares was largely a compositional effect driven by the rise in central grants. The significant reduction in central tax devolution throughout the panel is a more durable concern for states whose spending plans rely on predictable devolution flows.
+      </p>
+      <p>
+        <strong>Second, the pandemic-era improvement in expenditure quality was temporary.</strong> The 2021–22 spike in capex shares driven by SACI grants and relaxed borrowing limits has fully reversed. By 2023–24, the panel mean capex share (16 per cent) is materially below the pre-pandemic level (22–23 per cent). The post-2021 dummy in the fixed-effects regression is negative, large (-4.3 pp), and significant, underscoring the structural difficulty of sustaining higher capital investment once discretionary central grants taper off.
+      </p>
+      <p>
+        <strong>Third, fiscal sustainability is a differentiated concern.</strong> A subset of states (Maharashtra, Karnataka, Odisha, Bihar) has broadly complied with FRBM norms across the panel. A second group (Rajasthan, West Bengal, Tamil Nadu, Punjab) has remained persistently above the ceiling, driven by structural expenditure rigidities. A third group (north-eastern special-category states) records extreme deficit ratios that partly reflect their small GSDP bases but also genuine dependency on central transfers. The regression evidence confirms that only the 2020–21 shock year was associated with a statistically significant universal deterioration; the persistence of high deficits in the stressed states is a state-specific structural issue rather than a common time trend.
+      </p>
+
+      <h2>References</h2>
+      <ol>
+        <li>Government of India (2021). <em>Report of the Fifteenth Finance Commission for 2021–26</em>. New Delhi: XV Finance Commission Secretariat.</li>
+        <li>PRS India (various years). State budget analyses, 2018–19 to 2026–27. Available at: <a href="https://prsindia.org/budgets/states" target="_blank" rel="noopener noreferrer">https://prsindia.org/budgets/states</a>.</li>
+        <li>Reserve Bank of India (various years). <em>Handbook of Statistics on Indian States</em>. Mumbai: RBI. Available at: <a href="https://rbi.org.in" target="_blank" rel="noopener noreferrer">https://rbi.org.in</a>.</li>
+      </ol>
+
+      <h2>Appendix: Dataset Codebook & Replication Code</h2>
+      <p>
+        To ensure reproducibility, the complete R web-scraping scripts, data-cleaning pipelines, and Stata econometric do-files are available in the dedicated GitHub repository: <a href="https://github.com/srijayalakshmi/ECO634_AU_Winter_2026_Project" target="_blank" rel="noopener noreferrer">github.com/srijayalakshmi/ECO634_AU_Winter_2026_Project</a>.
+      </p>
+
+      <div class="table-wrap">
+        <table class="codebook-table">
+          <caption>Table 5: Codebook for State Finance Dataset</caption>
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>Description</th>
+              <th>Source</th>
+              <th>Unit</th>
+              <th>Type</th>
+              <th>Missing</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>state_name</code></td>
+              <td>Name of the Indian State/UT</td>
+              <td>PRS & RBI</td>
+              <td>—</td>
+              <td>String</td>
+              <td>0/93</td>
+            </tr>
+            <tr>
+              <td><code>fiscal_year</code></td>
+              <td>Financial Year (e.g., 2018–19)</td>
+              <td>PRS India</td>
+              <td>YYYY–YY</td>
+              <td>String</td>
+              <td>0/93</td>
+            </tr>
+            <tr>
+              <td><code>year</code></td>
+              <td>Fiscal year start</td>
+              <td>PRS India</td>
+              <td>YYYY</td>
+              <td>Numeric</td>
+              <td>6/93</td>
+            </tr>
+            <tr>
+              <td><code>estimate_type_rbi</code></td>
+              <td>Type of Estimate provided by RBI</td>
+              <td>RBI</td>
+              <td>—</td>
+              <td>String</td>
+              <td>0/93</td>
+            </tr>
+            <tr>
+              <td><code>gsdp_constant_crore</code></td>
+              <td>GSDP at Constant Prices (Base: 2011–12)</td>
+              <td>RBI</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>0/93</td>
+            </tr>
+            <tr>
+              <td><code>gsdp_current_crore</code></td>
+              <td>GSDP at Current Prices</td>
+              <td>RBI</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>0/93</td>
+            </tr>
+            <tr>
+              <td><code>estimate_type_prs</code></td>
+              <td>Budget/Revised/Actuals</td>
+              <td>PRS India</td>
+              <td>—</td>
+              <td>String</td>
+              <td>0/93</td>
+            </tr>
+            <tr>
+              <td><code>own_tax_revenue_cr</code></td>
+              <td>State taxes net of SGST refunds</td>
+              <td>PRS India</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>6/93</td>
+            </tr>
+            <tr>
+              <td><code>non_tax_revenue_cr</code></td>
+              <td>Fees, dividends, interest receipts</td>
+              <td>PRS India</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>0/93</td>
+            </tr>
+            <tr>
+              <td><code>central_tax_share_cr</code></td>
+              <td>Devolution under Finance Commission</td>
+              <td>PRS India</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>0/93</td>
+            </tr>
+            <tr>
+              <td><code>central_grants_cr</code></td>
+              <td>All central transfers excluding share</td>
+              <td>PRS India</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>0/93</td>
+            </tr>
+            <tr>
+              <td><code>total_revenue_receipts_cr</code></td>
+              <td>Sum of all revenue inflows</td>
+              <td>PRS India</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>6/93</td>
+            </tr>
+            <tr>
+              <td><code>revenue_expenditure_cr</code></td>
+              <td>Salaries, pensions, interest, subsidies</td>
+              <td>PRS India</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>16/93</td>
+            </tr>
+            <tr>
+              <td><code>capital_expenditure_cr</code></td>
+              <td>Net capital outlay and loans</td>
+              <td>PRS India</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>16/93</td>
+            </tr>
+            <tr>
+              <td><code>total_expenditure_cr</code></td>
+              <td>Revenue + capital expenditure</td>
+              <td>PRS India</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>16/93</td>
+            </tr>
+            <tr>
+              <td><code>revenue_balance_cr</code></td>
+              <td>Revenue receipts minus revenue exp.</td>
+              <td>PRS India</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>18/93</td>
+            </tr>
+            <tr>
+              <td><code>fiscal_deficit_cr</code></td>
+              <td>Reported or computed deficit</td>
+              <td>PRS India</td>
+              <td>Crore</td>
+              <td>Numeric</td>
+              <td>18/93</td>
+            </tr>
+            <tr>
+              <td><code>total_debt_outstanding</code></td>
+              <td>Percent of GSDP reported</td>
+              <td>PRS India</td>
+              <td>%</td>
+              <td>Numeric</td>
+              <td>0/93</td>
+            </tr>
+            <tr>
+              <td><code>total_exp_pct_gsdp</code></td>
+              <td>Total exp. as % of GSDP</td>
+              <td>PRS/RBI</td>
+              <td>%</td>
+              <td>Numeric</td>
+              <td>16/93</td>
+            </tr>
+            <tr>
+              <td><code>per_capita_gsdp_curr</code></td>
+              <td>Per Capita GSDP in INR</td>
+              <td>RBI</td>
+              <td>INR</td>
+              <td>Numeric</td>
+              <td>0/93</td>
+            </tr>
+            <tr>
+              <td><code>capex_share_total_exp</code></td>
+              <td>CapEx share of total expenditure</td>
+              <td>PRS India</td>
+              <td>%</td>
+              <td>Numeric</td>
+              <td>16/93</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <footer>
+      <p>Srijayalakshmi Venkatesh (Srija)</p>
+    </footer>
+  </div>
+</body>
+</html>
