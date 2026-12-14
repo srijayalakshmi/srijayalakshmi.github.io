@@ -136,6 +136,12 @@
       text-decoration: underline;
     }
 
+    .action-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
     .cv-btn {
       display: inline-block;
       width: 100%;
@@ -145,7 +151,7 @@
       color: #ffffff;
       text-decoration: none;
       border-radius: 6px;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 500;
     }
 
@@ -153,9 +159,20 @@
       background: var(--accent);
     }
 
+    .cv-btn-secondary {
+      background: #ffffff;
+      color: var(--heading);
+      border: 1px solid var(--border);
+    }
+
+    .cv-btn-secondary:hover {
+      background: #f1f5f9;
+      color: var(--heading);
+    }
+
     /* Right content column */
     .content section {
-      margin-bottom: 2rem;
+      margin-bottom: 2.1rem;
     }
 
     h2 {
@@ -179,26 +196,36 @@
       margin-bottom: 0.55rem;
     }
 
-    ul.work-list {
-      margin: 0;
-      padding-left: 1.25rem;
+    /* View-only CV frame */
+    .cv-viewer-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      padding: 1rem;
     }
 
-    ul.work-list li {
-      margin-bottom: 0.6rem;
+    .cv-frame {
+      width: 100%;
+      height: 640px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #ffffff;
+      display: block;
     }
 
-    .meta {
+    .cv-note {
+      margin: 0.75rem 0 0;
+      font-size: 0.9rem;
       color: var(--muted);
-      font-size: 0.92rem;
     }
 
-    a.inline-link {
+    .cv-note a {
       color: var(--accent);
+      font-weight: 500;
       text-underline-offset: 3px;
     }
 
-    a.inline-link:hover {
+    .cv-note a:hover {
       color: var(--heading);
     }
 
@@ -220,6 +247,10 @@
         max-width: 240px;
         aspect-ratio: 1 / 1;
       }
+
+      .cv-frame {
+        height: 460px;
+      }
     }
   </style>
 </head>
@@ -229,6 +260,7 @@
       <a class="brand" href="index.html">Srijayalakshmi Venkatesh</a>
       <nav class="topnav" aria-label="Primary navigation">
         <a class="active" href="index.html">Home</a>
+        <a href="#cv-view">CV</a>
         <a href="research.html">Research &amp; Articles</a>
         <a href="projects.html">Projects &amp; Code</a>
       </nav>
@@ -246,7 +278,10 @@
           <li><strong>Site:</strong> <a href="https://srijayalakshmi.github.io/">srijayalakshmi.github.io</a></li>
         </ul>
 
-        <a class="cv-btn" href="files/Srijayalakshmi_CV.pdf">Download CV (PDF)</a>
+        <div class="action-stack">
+          <a class="cv-btn" href="#cv-view">View CV</a>
+          <a class="cv-btn cv-btn-secondary" href="mailto:srijayalakshmi.v@ahduni.edu.in?subject=Request%20for%20CV%20%E2%80%94%20Srijayalakshmi%20Venkatesh">Mail to Request CV</a>
+        </div>
       </aside>
 
       <main class="content">
@@ -270,6 +305,24 @@
             <li><strong>Languages:</strong> English (proficient), Hindi (bilingual proficiency), Tamil (native proficiency)</li>
             <li><strong>AI Tools:</strong> Econometric/statistical software scripting using AI-assisted code generation</li>
           </ol>
+        </section>
+
+        <section id="cv-view">
+          <h2>Curriculum Vitae (View Only)</h2>
+          <div class="cv-viewer-box">
+            <iframe
+              class="cv-frame"
+              src="files/Srijayalakshmi_CV.pdf#toolbar=0&navpanes=0&scrollbar=1"
+              title="Curriculum Vitae of Srijayalakshmi Venkatesh (Srija)"
+              oncontextmenu="return false;"
+            ></iframe>
+            <p class="cv-note">
+              Direct downloads are disabled on the page. Please
+              <a href="mailto:srijayalakshmi.v@ahduni.edu.in?subject=Request%20for%20CV%20%E2%80%94%20Srijayalakshmi%20Venkatesh">email me</a>
+              (or <a href="mailto:srijayalakshmi.venkatesh@gmail.com?subject=Request%20for%20CV%20%E2%80%94%20Srijayalakshmi%20Venkatesh">personal email</a>)
+              to request a copy of my CV.
+            </p>
+          </div>
         </section>
       </main>
     </div>
