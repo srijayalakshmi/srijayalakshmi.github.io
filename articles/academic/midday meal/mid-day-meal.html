@@ -171,7 +171,61 @@
       text-align: center;
     }
 
-    /* Figures & Graphs (.png) */
+    /* Academic Tables */
+    .table-wrap {
+      margin: 1.5rem 0;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      text-align: right;
+    }
+
+    caption {
+      caption-side: top;
+      text-align: left;
+      font-weight: 600;
+      color: var(--heading);
+      margin-bottom: 0.5rem;
+      font-size: 0.96rem;
+    }
+
+    th, td {
+      padding: 0.5rem 0.65rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    thead th {
+      border-top: 2px solid var(--heading);
+      border-bottom: 1.5px solid var(--heading);
+      color: var(--heading);
+      font-weight: 600;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 2px solid var(--heading);
+    }
+
+    th:first-child, td:first-child {
+      text-align: left;
+    }
+
+    .se {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .table-note {
+      margin-top: 0.45rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Figures & Graphs */
     .article-figure {
       margin: 1.75rem 0;
       padding: 1rem;
@@ -192,52 +246,6 @@
       font-size: 0.88rem;
       color: var(--muted);
       text-align: left;
-    }
-
-    /* Attached Regression Output Cards (.rtf) */
-    .table-attachment {
-      margin: 1.35rem 0;
-      padding: 0.95rem 1.15rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-
-    .table-attachment-info {
-      font-size: 0.93rem;
-      color: var(--text);
-    }
-
-    .table-attachment-info strong {
-      color: var(--heading);
-      display: block;
-      margin-bottom: 0.15rem;
-    }
-
-    .table-attachment-info span {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    .table-attachment a.rtf-btn {
-      display: inline-block;
-      padding: 0.45rem 0.85rem;
-      background: var(--heading);
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 6px;
-      font-size: 0.86rem;
-      font-weight: 500;
-      white-space: nowrap;
-    }
-
-    .table-attachment a.rtf-btn:hover {
-      background: var(--accent);
     }
 
     code {
@@ -308,21 +316,21 @@
       <figure class="article-figure">
         <img src="national_pc_school.png" alt="National trends in per-capita primary schools across Indian states" />
         <figcaption>
-          <strong>Figure 1:</strong> National trajectory of per-capita schools (<code>pc_school</code>) across Indian states, illustrating extensive-margin school expansion over the study window.
+          <strong>Figure 1:</strong> National trajectory of per-capita schools (<code>pc_school</code>) across Indian states, illustrating extensive-margin school expansion over the study window. Generated in STATA.
         </figcaption>
       </figure>
 
       <figure class="article-figure">
         <img src="national_ptr.png" alt="National trends in average pupil-teacher ratio across Indian states" />
         <figcaption>
-          <strong>Figure 2:</strong> National trajectory of the average pupil–teacher ratio (<code>avg_pupil_teacher_ratio</code>), reflecting shifts in teaching staff relative to student enrolment.
+          <strong>Figure 2:</strong> National trajectory of the average pupil–teacher ratio (<code>avg_pupil_teacher_ratio</code>), reflecting shifts in teaching staff relative to student enrolment. Generated in STATA.
         </figcaption>
       </figure>
 
       <figure class="article-figure">
         <img src="national_classroom_ratio.png" alt="National trends in average student-classroom ratio across Indian states" />
         <figcaption>
-          <strong>Figure 3:</strong> National trajectory of the average student–classroom ratio (<code>avg_student_classroom_ratio</code>), capturing physical classroom density over time.
+          <strong>Figure 3:</strong> National trajectory of the average student–classroom ratio (<code>avg_student_classroom_ratio</code>), capturing physical classroom density over time. Generated in STATA.
         </figcaption>
       </figure>
 
@@ -334,7 +342,7 @@
         $$Y_{st} = \beta_0 + \beta_1 \text{MDM}_{st} + \beta_2 \text{Population}_{st} + \beta_3 (\text{Population}_{st} \times \text{MDM}_{st}) + \alpha_s + \varepsilon_{st}$$
       </div>
       <p>
-        where $Y_{st}$ denotes the school infrastructure outcome (<code>pc_school</code>, <code>avg_pupil_teacher_ratio</code>, or <code>avg_student_classroom_ratio</code>) for state $s$ in year $t$, $\text{MDM}_{st}$ measures continuous program intensity (<code>mdm_program</code>), $\text{Population}_{st}$ controls for underlying demographic scale, and $\alpha_s$ represents state fixed effects. In Column (2) of each baseline regression file, the interaction term $(\text{Population}_{st} \times \text{MDM}_{st})$ tests whether program effects differ systematically across more populous states.
+        where $Y_{st}$ denotes the school infrastructure outcome (<code>pc_school</code>, <code>avg_pupil_teacher_ratio</code>, or <code>avg_student_classroom_ratio</code>) for state $s$ in year $t$, $\text{MDM}_{st}$ measures continuous program intensity (<code>mdm_program</code>), $\text{Population}_{st}$ controls for underlying demographic scale, and $\alpha_s$ represents state fixed effects. In Column (2) of each baseline table, the interaction term $(\text{Population}_{st} \times \text{MDM}_{st})$ tests whether program effects differ systematically across more populous states.
       </p>
       <p>
         To verify that findings are not driven by functional-form assumptions on program intensity, we estimate a parallel set of robustness specifications replacing continuous <code>mdm_program</code> with a binary post-implementation indicator (<code>mdm_dummy</code>) and its population interaction (<code>pop_x_dummy</code>).
@@ -344,75 +352,303 @@
 
       <h3>4.1 Extensive-Margin School Expansion (Per-Capita Schools)</h3>
       <p>
-        Across both the baseline specification (Column 1) and the interacted specification (Column 2), Midday Meal rollout is positively and significantly associated with per-capita school availability ($+0.000247$ and $+0.000259$, $p < 0.01$; $N = 378$). The negative and marginally significant interaction term in Column (2) ($p < 0.10$) indicates that per-capita school gains were slightly more pronounced in smaller-population states.
+        Table 1 reports fixed-effects estimates for per-capita schools. Across both the baseline specification (Column 1) and the interacted specification (Column 2), Midday Meal rollout is positively and significantly associated with per-capita school availability ($+0.000247$ and $+0.000259$, $p < 0.01$). The negative and marginally significant interaction term in Column (2) ($p < 0.10$) indicates that per-capita school gains were slightly more pronounced in smaller-population states.
       </p>
 
-      <div class="table-attachment">
-        <div class="table-attachment-info">
-          <strong>Table 1: Impact of MDM Program on Per-Capita Schools</strong>
-          <span>Stata regression output (<code>Regression_Results_2_2.rtf</code>) · $N = 378$</span>
-        </div>
-        <a class="rtf-btn" href="Regression_Results_2_2.rtf" download>Download Table 1 (.rtf)</a>
+      <div class="table-wrap">
+        <table>
+          <caption>Table 1: Impact of MDM Program on Per-Capita Schools</caption>
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>(1) pc_school</th>
+              <th>(2) pc_school with Interaction</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>population</code></td>
+              <td>0.000000000***<span class="se">(0.000000000)</span></td>
+              <td>0.000000000***<span class="se">(0.000000000)</span></td>
+            </tr>
+            <tr>
+              <td><code>mdm_program</code></td>
+              <td>0.000246757***<span class="se">(0.000049414)</span></td>
+              <td>0.000258709***<span class="se">(0.000049613)</span></td>
+            </tr>
+            <tr>
+              <td><code>pop_x_mdm</code></td>
+              <td></td>
+              <td>-0.000000000*<span class="se">(0.000000000)</span></td>
+            </tr>
+            <tr>
+              <td>Constant</td>
+              <td>0.001638819***<span class="se">(0.000128714)</span></td>
+              <td>0.001554885***<span class="se">(0.000135477)</span></td>
+            </tr>
+            <tr>
+              <td>Observations</td>
+              <td>378</td>
+              <td>378</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Standard errors in parentheses. * p < 0.10, ** p < 0.05, *** p < 0.01.</p>
       </div>
 
       <h3>4.2 Instructional Congestion (Pupil–Teacher Ratio)</h3>
       <p>
-        While school counts expanded, teacher recruitment lagged behind student enrolment growth. A unit increase in <code>mdm_program</code> raises the average pupil–teacher ratio by $0.205$ students per teacher in Column (1) ($p < 0.01$) and $0.195$ in Column (2) ($p < 0.01$), relative to a baseline constant of roughly $18.7$ students per teacher. The population interaction term is statistically indistinguishable from zero, indicating that teacher shortages accompanying MDM expansion occurred broadly across both large and small states.
+        While school counts expanded, Table 2 shows that teacher recruitment lagged behind student enrolment growth. A unit increase in <code>mdm_program</code> raises the average pupil–teacher ratio by $0.205$ students per teacher in Column (1) ($p < 0.01$) and $0.195$ in Column (2) ($p < 0.01$), relative to a baseline mean constant of roughly $18.7$ students per teacher. The population interaction term is statistically indistinguishable from zero, indicating that teacher shortages accompanying MDM expansion occurred broadly across both large and small states.
       </p>
 
-      <div class="table-attachment">
-        <div class="table-attachment-info">
-          <strong>Table 2: Impact of MDM Program on Average Pupil–Teacher Ratio</strong>
-          <span>Stata regression output (<code>Regression_Results_2_3.rtf</code>) · $N = 378$</span>
-        </div>
-        <a class="rtf-btn" href="Regression_Results_2_3.rtf" download>Download Table 2 (.rtf)</a>
+      <div class="table-wrap">
+        <table>
+          <caption>Table 2: Impact of MDM Program on Average Pupil–Teacher Ratio</caption>
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>(1) avg_pupil_teacher_ratio</th>
+              <th>(2) avg_pupil_teacher_ratio with Interaction</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>population</code></td>
+              <td>0.000000010<span class="se">(0.000000010)</span></td>
+              <td>0.000000002<span class="se">(0.000000012)</span></td>
+            </tr>
+            <tr>
+              <td><code>mdm_program</code></td>
+              <td>0.204764446***<span class="se">(0.057085482)</span></td>
+              <td>0.195319524***<span class="se">(0.057481327)</span></td>
+            </tr>
+            <tr>
+              <td><code>pop_x_mdm</code></td>
+              <td></td>
+              <td>0.000000001<span class="se">(0.000000001)</span></td>
+            </tr>
+            <tr>
+              <td>Constant</td>
+              <td>18.709417979***<span class="se">(0.148695863)</span></td>
+              <td>18.775745804***<span class="se">(0.156963054)</span></td>
+            </tr>
+            <tr>
+              <td>Observations</td>
+              <td>378</td>
+              <td>378</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Standard errors in parentheses. * p < 0.10, ** p < 0.05, *** p < 0.01.</p>
       </div>
 
       <h3>4.3 Physical Classroom Congestion (Student–Classroom Ratio)</h3>
       <p>
-        Physical classroom capacity experienced an even sharper bottleneck. Program exposure increases the average student–classroom ratio by $0.479$ students per classroom in Column (1) ($p < 0.01$) and $0.477$ in Column (2) ($p < 0.01$)—more than double the magnitude of the pupil–teacher ratio effect. Even though new schools were established, classroom construction within schools did not expand fast enough to absorb higher enrolment and attendance induced by the midday meal incentive.
+        Table 3 reveals an even sharper bottleneck in physical classroom capacity. Program exposure increases the average student–classroom ratio by $0.479$ students per classroom in Column (1) ($p < 0.01$) and $0.477$ in Column (2) ($p < 0.01$)—more than double the magnitude of the pupil–teacher ratio effect. Even though new schools were established (Table 1), classroom construction within schools did not expand fast enough to absorb higher enrolment and attendance induced by the midday meal incentive.
       </p>
 
-      <div class="table-attachment">
-        <div class="table-attachment-info">
-          <strong>Table 3: Impact of MDM Program on Average Student–Classroom Ratio</strong>
-          <span>Stata regression output (<code>Regression_Results_2_4.rtf</code>) · $N = 378$</span>
-        </div>
-        <a class="rtf-btn" href="Regression_Results_2_4.rtf" download>Download Table 3 (.rtf)</a>
+      <div class="table-wrap">
+        <table>
+          <caption>Table 3: Impact of MDM Program on Average Student–Classroom Ratio</caption>
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>(1) avg_student_classroom_ratio</th>
+              <th>(2) avg_student_classroom_ratio with Interaction</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>population</code></td>
+              <td>-0.000000026**<span class="se">(0.000000010)</span></td>
+              <td>-0.000000028**<span class="se">(0.000000012)</span></td>
+            </tr>
+            <tr>
+              <td><code>mdm_program</code></td>
+              <td>0.479277310***<span class="se">(0.057781193)</span></td>
+              <td>0.477065940***<span class="se">(0.058321381)</span></td>
+            </tr>
+            <tr>
+              <td><code>pop_x_mdm</code></td>
+              <td></td>
+              <td>0.000000000<span class="se">(0.000000001)</span></td>
+            </tr>
+            <tr>
+              <td>Constant</td>
+              <td>15.775944875***<span class="se">(0.150508046)</span></td>
+              <td>15.791474424***<span class="se">(0.159256971)</span></td>
+            </tr>
+            <tr>
+              <td>Observations</td>
+              <td>378</td>
+              <td>378</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Standard errors in parentheses. * p < 0.10, ** p < 0.05, *** p < 0.01.</p>
       </div>
 
       <h2>5. Robustness Checks: Continuous vs. Binary Program Treatment</h2>
       <p>
-        To test sensitivity to how program rollout is measured, the robustness files compare the continuous program intensity specification (Column 1) directly against a binary program rollout indicator (<code>mdm_dummy</code>, Column 2) across all three infrastructure outcomes:
+        Tables 4, 5, and 6 compare the continuous program intensity specification (Column 1) directly against a binary program rollout indicator (<code>mdm_dummy</code>, Column 2) across all three infrastructure outcomes.
       </p>
       <ul>
-        <li><strong>Per-Capita Schools:</strong> Under the binary dummy specification, the point estimate remains positive ($+0.000177$) but loses statistical precision ($SE = 0.000167$), suggesting that extensive-margin school expansion tracked cumulative program intensity rather than a single discrete jump at rollout.</li>
-        <li><strong>Pupil–Teacher Ratio:</strong> The binary indicator yields a large, positive, and highly significant jump of $+0.544$ students per teacher ($p < 0.01$), confirming that teacher staffing lagged immediately upon program adoption.</li>
-        <li><strong>Student–Classroom Ratio:</strong> Program adoption is associated with a statistically significant increase of $+0.768$ students per classroom ($p < 0.01$), reinforcing the conclusion that physical classroom capacity was the tightest binding constraint.</li>
+        <li><strong>Per-Capita Schools (Table 4):</strong> Under the binary dummy specification, the point estimate remains positive ($+0.000177$) but loses statistical precision ($SE = 0.000167$), suggesting that extensive-margin school expansion tracked cumulative program intensity rather than a single discrete jump at rollout.</li>
+        <li><strong>Pupil–Teacher Ratio (Table 5):</strong> The binary indicator yields a large, positive, and highly significant jump of $+0.544$ students per teacher ($p < 0.01$), confirming that teacher staffing lagged immediately upon program adoption.</li>
+        <li><strong>Student–Classroom Ratio (Table 6):</strong> Program adoption is associated with a statistically significant increase of $+0.768$ students per classroom ($p < 0.01$), reinforcing the conclusion that physical classroom capacity was the tightest binding constraint.</li>
       </ul>
 
-      <div class="table-attachment">
-        <div class="table-attachment-info">
-          <strong>Table 4: Robustness Check — Per-Capita Schools (Continuous vs. Dummy MDM)</strong>
-          <span>Stata regression output (<code>Regression_Results_Robustness_1.rtf</code>) · $N = 378$</span>
-        </div>
-        <a class="rtf-btn" href="Regression_Results_Robustness_1.rtf" download>Download Table 4 (.rtf)</a>
+      <div class="table-wrap">
+        <table>
+          <caption>Table 4: Robustness — Per-Capita Schools (Continuous vs. Dummy MDM)</caption>
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>(1) Continuous MDM</th>
+              <th>(2) Dummy MDM</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>population</code></td>
+              <td>0.000000000***<span class="se">(0.000000000)</span></td>
+              <td>0.000000000***<span class="se">(0.000000000)</span></td>
+            </tr>
+            <tr>
+              <td><code>mdm_program</code></td>
+              <td>0.000258709***<span class="se">(0.000049613)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><code>pop_x_mdm</code></td>
+              <td>-0.000000000*<span class="se">(0.000000000)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><code>mdm_dummy</code></td>
+              <td></td>
+              <td>0.000176955<span class="se">(0.000166896)</span></td>
+            </tr>
+            <tr>
+              <td><code>pop_x_dummy</code></td>
+              <td></td>
+              <td>-0.000000000<span class="se">(0.000000000)</span></td>
+            </tr>
+            <tr>
+              <td>Constant</td>
+              <td>0.001554885***<span class="se">(0.000135477)</span></td>
+              <td>0.002005807***<span class="se">(0.000123963)</span></td>
+            </tr>
+            <tr>
+              <td>Observations</td>
+              <td>378</td>
+              <td>378</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Standard errors in parentheses. * p < 0.10, ** p < 0.05, *** p < 0.01.</p>
       </div>
 
-      <div class="table-attachment">
-        <div class="table-attachment-info">
-          <strong>Table 5: Robustness Check — Average Pupil–Teacher Ratio (Continuous vs. Dummy MDM)</strong>
-          <span>Stata regression output (<code>Regression_Results_Robustness_2.rtf</code>) · $N = 378$</span>
-        </div>
-        <a class="rtf-btn" href="Regression_Results_Robustness_2.rtf" download>Download Table 5 (.rtf)</a>
+      <div class="table-wrap">
+        <table>
+          <caption>Table 5: Robustness — Average Pupil–Teacher Ratio (Continuous vs. Dummy MDM)</caption>
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>(1) Continuous MDM</th>
+              <th>(2) Dummy MDM</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>population</code></td>
+              <td>0.000000002<span class="se">(0.000000012)</span></td>
+              <td>-0.000000002<span class="se">(0.000000013)</span></td>
+            </tr>
+            <tr>
+              <td><code>mdm_program</code></td>
+              <td>0.195319524***<span class="se">(0.057481327)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><code>pop_x_mdm</code></td>
+              <td>0.000000001<span class="se">(0.000000001)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><code>mdm_dummy</code></td>
+              <td></td>
+              <td>0.544098797***<span class="se">(0.186630834)</span></td>
+            </tr>
+            <tr>
+              <td><code>pop_x_dummy</code></td>
+              <td></td>
+              <td>0.000000006<span class="se">(0.000000006)</span></td>
+            </tr>
+            <tr>
+              <td>Constant</td>
+              <td>18.775745804***<span class="se">(0.156963054)</span></td>
+              <td>18.958773916***<span class="se">(0.138620771)</span></td>
+            </tr>
+            <tr>
+              <td>Observations</td>
+              <td>378</td>
+              <td>378</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Standard errors in parentheses. * p < 0.10, ** p < 0.05, *** p < 0.01.</p>
       </div>
 
-      <div class="table-attachment">
-        <div class="table-attachment-info">
-          <strong>Table 6: Robustness Check — Average Student–Classroom Ratio (Continuous vs. Dummy MDM)</strong>
-          <span>Stata regression output (<code>Regression_Results_Robustness_3.rtf</code>) · $N = 378$</span>
-        </div>
-        <a class="rtf-btn" href="Regression_Results_Robustness_3.rtf" download>Download Table 6 (.rtf)</a>
+      <div class="table-wrap">
+        <table>
+          <caption>Table 6: Robustness — Average Student–Classroom Ratio (Continuous vs. Dummy MDM)</caption>
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>(1) Continuous MDM</th>
+              <th>(2) Dummy MDM</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>population</code></td>
+              <td>-0.000000028**<span class="se">(0.000000012)</span></td>
+              <td>-0.000000028*<span class="se">(0.000000014)</span></td>
+            </tr>
+            <tr>
+              <td><code>mdm_program</code></td>
+              <td>0.477065940***<span class="se">(0.058321381)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><code>pop_x_mdm</code></td>
+              <td>0.000000000<span class="se">(0.000000001)</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td><code>mdm_dummy</code></td>
+              <td></td>
+              <td>0.768130115***<span class="se">(0.202990518)</span></td>
+            </tr>
+            <tr>
+              <td><code>pop_x_dummy</code></td>
+              <td></td>
+              <td>-0.000000005<span class="se">(0.000000006)</span></td>
+            </tr>
+            <tr>
+              <td>Constant</td>
+              <td>15.791474424***<span class="se">(0.159256971)</span></td>
+              <td>16.393147574***<span class="se">(0.150771989)</span></td>
+            </tr>
+            <tr>
+              <td>Observations</td>
+              <td>378</td>
+              <td>378</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Standard errors in parentheses. * p < 0.10, ** p < 0.05, *** p < 0.01.</p>
       </div>
 
       <h2>6. Implications for Student Learning & Policy Design</h2>
