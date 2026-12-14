@@ -3,11 +3,182 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name</title>
+  <title>Srijayalakshmi Venkatesh (Srija) — Economics</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #1e293b;
+      --muted: #475569;
+      --heading: #0f172a;
+      --accent: #334155;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .name {
+      margin: 0 0 0.35rem;
+      font-size: 2rem;
+      line-height: 1.2;
+      color: var(--heading);
+    }
+
+    .role {
+      margin: 0 0 1rem;
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .links a,
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+    }
+
+    .links a:hover,
+    nav a:hover {
+      color: var(--heading);
+      border-bottom-color: var(--heading);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    section {
+      margin-bottom: 2.25rem;
+    }
+
+    h2 {
+      margin: 0 0 0.85rem;
+      font-size: 1.25rem;
+      color: var(--heading);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+
+    p {
+      margin: 0 0 0.9rem;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.55rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.25rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
-  <h1>Your Name</h1>
-  <p>Welcome to my GitHub Pages website.</p>
-  <p><a href="https://github.com/srijayalakshmi">My GitHub Profile</a></p>
+  <div class="container">
+    <header>
+      <h1 class="name">Srijayalakshmi Venkatesh (Srija)</h1>
+      <p class="role">M.S. in Economics · Ahmedabad University</p>
+
+      <div class="links">
+        <a href="files/Srijayalakshmi_CV.pdf">CV (PDF)</a>
+        <a href="https://srijayalakshmi.github.io/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:srijayalakshmi.v@ahduni.edu.in">Email Academic</a>
+        <a href="mailto:srijayalakshmi.venkatesh@gmail.com">Email Personal</a>
+      </div>
+
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research &amp; Articles</a>
+        <a href="#skills">Skills &amp; Data</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p>
+          Hello &amp; Namaste! My name is <strong>Srijayalakshmi Venkatesh (Srija)</strong>. I am currently
+          pursuing <strong>Master of Science (M.S.) in Economics</strong> at <strong>Ahmedabad University</strong>.
+          My academic journey is focused on learning and applying Economics fundamentals for research and policy,
+          with core interests in <strong>labour</strong>, <strong>development</strong>, and <strong>macroeconomics</strong>.
+        </p>
+      </section>
+
+      <section id="research">
+        <h2>Research &amp; Articles</h2>
+        <ul>
+          <li>
+            <strong>Research Project / Article Title 1</strong>
+            <span class="meta">— Short summary of the empirical question, method, and finding.</span><br />
+            <a href="https://github.com/your-username/repo-1" target="_blank" rel="noopener noreferrer">Code / Repository</a>
+          </li>
+          <li>
+            <strong>Research Project / Article Title 2</strong>
+            <span class="meta">— Short summary of the empirical question, method, and finding.</span><br />
+            <a href="https://github.com/your-username/repo-2" target="_blank" rel="noopener noreferrer">Code / Repository</a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="skills">
+        <h2>Skills, Datasets &amp; Languages</h2>
+        <ul>
+          <li><strong>Software &amp; Programming:</strong> STATA, R, LaTeX; econometric and statistical scripting using AI-assisted code generation</li>
+          <li><strong>Datasets:</strong> CMIE CPHS, CMIE Industry Outlook, CMIE Prowess, RBI DBIE, PLFS, BIES, Bloomberg</li>
+          <li><strong>Languages:</strong> English (proficient), Hindi (bilingual proficiency), Tamil (native proficiency)</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Srijayalakshmi Venkatesh · Hosted on GitHub Pages</p>
+    </footer>
+  </div>
 </body>
 </html>
