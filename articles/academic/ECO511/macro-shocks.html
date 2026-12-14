@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Effects of Monetary and Fiscal Policy on India’s GDP — Srijayalakshmi Venkatesh</title>
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #1e293b;
+      --muted: #475569;
+      --heading: #0f172a;
+      --accent: #334155;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 1.75rem 1.5rem 4rem;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-bottom: 1.15rem;
+      margin-bottom: 2.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: var(--heading);
+      text-decoration: none;
+    }
+
+    .topnav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.35rem;
+      font-size: 0.95rem;
+    }
+
+    .topnav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      padding-bottom: 2px;
+      border-bottom: 1.5px solid transparent;
+    }
+
+    .topnav a:hover,
+    .topnav a.active {
+      color: var(--heading);
+      border-bottom-color: var(--heading);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1.25rem;
+      font-size: 0.9rem;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      color: var(--heading);
+      text-decoration: underline;
+    }
+
+    article h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.75rem;
+      line-height: 1.3;
+      color: var(--heading);
+    }
+
+    .article-meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.75rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-meta a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    .abstract-box {
+      background: var(--surface);
+      border-left: 3px solid var(--heading);
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.75rem;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .abstract-box h2 {
+      margin: 0 0 0.45rem;
+      font-size: 1.05rem;
+      border: none;
+      padding: 0;
+    }
+
+    .abstract-box p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    article h2 {
+      margin: 2.1rem 0 0.7rem;
+      font-size: 1.28rem;
+      color: var(--heading);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.3rem;
+    }
+
+    article h3 {
+      margin: 1.45rem 0 0.5rem;
+      font-size: 1.06rem;
+      color: var(--heading);
+    }
+
+    article p {
+      margin: 0 0 1rem;
+    }
+
+    article ol, article ul {
+      margin: 0 0 1.25rem;
+      padding-left: 1.4rem;
+    }
+
+    article li {
+      margin-bottom: 0.45rem;
+    }
+
+    .equation-block {
+      margin: 1.35rem 0;
+      padding: 0.9rem 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow-x: auto;
+      text-align: center;
+    }
+
+    .article-figure {
+      margin: 1.75rem 0;
+      padding: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .article-figure img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+
+    .article-figure figcaption {
+      margin-top: 0.65rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: left;
+    }
+
+    footer {
+      margin-top: 3rem;
+      border-top: 1px solid var(--border);
+      padding-top: 1.25rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="../../../index.html">Srijayalakshmi Venkatesh</a>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="../../../index.html">Home</a>
+        <a href="../../../research_and_articles.html">Research & Articles</a>
+        <a class="active" href="../../../academic_projects.html">Projects & Code</a>
+      </nav>
+    </header>
+
+    <a class="back-link" href="../../../academic_projects.html">← Back to Academic Projects</a>
+
+    <article>
+      <h1>Effects of Monetary and Fiscal Policy on India’s GDP</h1>
+      <div class="article-meta">
+        ECO 511: Intermediate Macroeconomics · Ahmedabad University · Co-authored with Anagha VB, S Smriti, and Ira Narain ·
+        <a href="https://github.com/srijayalakshmi/ECO511_AU_Monsoon_2025_Project" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      </div>
+
+      <div class="abstract-box">
+        <h2>Abstract</h2>
+        <p>
+          This article summarises an empirical investigation into the dynamic effects of structural fiscal and monetary policy shocks on India’s aggregate economic output (Real GDP) from FY 2000 to 2025. We initially use Two-Stage Least Squares (2SLS) regression to provide empirical support for the theoretical IS–LM framework. Using a Vector Autoregression Exogenous (VARX) model, we statistically examine the dynamic effects of conventional fiscal and monetary policy in the short to medium run. Our analysis shows that standard fiscal and monetary policies appear to lack potent, measurable dynamic effects at annual frequency, suggesting that sustainable growth must come primarily from structural and supply-side reforms.
+        </p>
+      </div>
+
+      <h2>1. Introduction</h2>
+      <p>
+        The Indian economy in the 21st century has been characterised by its rapid ascent to become one of the world’s largest economies, driven by sustained growth, significant policy reforms, and a marked reliance on active macroeconomic management. To maintain stability and promote long-term development, the top-most policymaking units of the country—the Government (Fiscal Policy) and the Reserve Bank of India (RBI) (Monetary Policy)—frequently adjust key levers.
+      </p>
+      <p>
+        Economic theory, such as the IS–LM model (Hicks, 1937; Keynes, 1936), provides a framework to understand the influence of these policy interventions on aggregate economic output. Our study of fiscal and monetary policy shocks is grounded in modern macroeconometrics, specifically using a Vector Autoregression Exogenous (VARX) model on annual data spanning 25 years to isolate policy shocks and measure their independent dynamic effect on Real GDP growth.
+      </p>
+
+      <h2>2. Methodology and Data</h2>
+      <p>
+        The data for this analysis was sourced from institutional and financial databases, primarily Bloomberg L.P., the Reserve Bank of India (RBI), and the Centre for Monitoring Indian Economy (CMIE). All nominal variables were deflated and transformed into annual growth rates to isolate real economic fluctuations.
+      </p>
+      <p>
+        Before estimating the fully dynamic VARX model, we perform a preliminary analysis using Two-Stage Least Squares (2SLS) regression to provide empirical support for the theoretical IS–LM framework. This step establishes the fundamental baseline relationships suggested by the model before accounting for simultaneous, dynamic feedback.
+      </p>
+      <p>
+        The VARX methodology is well-suited for this analysis because it treats all core variables (Real GDP, Real Government Expenditure, and Real Repo Rate) as endogenous—allowing them to influence one another over time without imposing rigid assumptions on which variable is strictly independent or dependent. We focused on the growth rates of three endogenous variables: Real GDP, Real Government Expenditure, and Real Repo Rate. To ensure our results are robust against external supply disturbances, we included the Real OPEC Price growth rate as an exogenous control variable. A lag length of two years was selected to capture delayed transmission effects as policy decisions filter through the economy.
+      </p>
+
+      <h2>3. Empirical Model</h2>
+
+      <h3>3.1 IS Curve Equation (2SLS)</h3>
+      <div class="equation-block">
+        $$\text{Real GDP Growth Rate}_t = \alpha_0 + \alpha_1 \text{Real Government Expenditure Growth Rate}_{\text{Instrumented}} + \alpha_2 \text{Real OPEC Prices Growth Rate}_t + \epsilon_{\text{IS}}$$
+      </div>
+      <p>
+        To structurally identify goods market equilibrium, we estimate the IS Curve equation using a Two-Stage Least Squares (2SLS) regression, modelling real output growth as a function of fiscal policy and external supply shocks. Given that government spending is endogenous to economic activity, we instrument it using the first lag of government expenditure. This two-step process isolates the variation in spending driven by past fiscal decisions rather than current output fluctuations, ensuring that estimates reduce simultaneity bias and that the residual captures Aggregate Demand shocks independent of automatic fiscal stabilizers.
+      </p>
+
+      <h3>3.2 LM Curve Equation (2SLS)</h3>
+      <div class="equation-block">
+        $$\text{Real M3 Growth Rate}_t = \beta_0 + \beta_1 \text{Real Repo Rate Growth Rate}_{\text{Instrumented}} + \beta_2 \text{Real OPEC Prices Growth Rate}_t + \epsilon_{\text{LM}}$$
+      </div>
+      <p>
+        To structurally identify money market equilibrium, we estimate the LM Curve equation using the 2SLS method, modelling real broad money supply (M3) growth as a function of the policy interest rate and external shocks. Recognising that the central bank’s setting of the Repo Rate is endogenous to current monetary conditions, we instrument the variable using its own first lag. This approach isolates the variation in interest rates driven by past policy stance rather than simultaneous money demand fluctuations, while controlling for Real OPEC Prices to account for exogenous inflation shocks.
+      </p>
+
+      <h3>3.3 Vector Autoregression with Exogenous Variables (VARX)</h3>
+      <div class="equation-block">
+        $$\mathbf{Y}_t = \mathbf{C} + \mathbf{A}_1 \mathbf{Y}_{t-1} + \mathbf{A}_2 \mathbf{Y}_{t-2} + \mathbf{B}_0 \mathbf{X}_t + \mathbf{e}_t$$
+        $$\mathbf{Y}_t = \begin{bmatrix} \text{Real GDP Growth Rate}_t \\ \text{Real Government Expenditure Growth Rate}_t \\ \text{Real Repo Rate Growth Rate}_t \end{bmatrix} \quad \text{and} \quad \mathbf{X}_t = \begin{bmatrix} \text{Real OPEC Prices Growth Rate}_t \\ \text{L1\_Real OPEC Prices Growth Rate}_t \end{bmatrix}$$
+      </div>
+      <p>
+        The VARX framework stacks endogenous variables into vectors and matrices to capture their joint dynamic interaction over time, with all variables entering in percentage growth rates rather than levels:
+      </p>
+      <ul>
+        <li><strong>Endogenous Variables ($\mathbf{Y}_t$):</strong> Contains the annual growth rates of Real GDP, Real Government Expenditure, and Real Repo Rate. Each row of the system treats one variable as dependent on two annual lags of all endogenous variables.</li>
+        <li><strong>Exogenous Variables ($\mathbf{X}_t$):</strong> Contains the growth rate of Real OPEC Prices entered both contemporaneously ($t$) and with one lag ($t-1$), capturing both the immediate impact of an external oil price shock and its persistence into the following year.</li>
+      </ul>
+
+      <h2>4. Model Results</h2>
+
+      <h3>4.1 2SLS Estimation Results</h3>
+
+      <figure class="article-figure">
+        <img src="IS_Framework.png" alt="Time series plot of Real GDP growth, Government Expenditure growth, and Real OPEC Price growth" />
+        <figcaption>
+          <strong>Figure 1:</strong> Annual growth rates of Real GDP, Real Government Expenditure, and Real OPEC Prices in India (FY 2000–2025). Generated in STATA.
+        </figcaption>
+      </figure>
+
+      <p>
+        The 2SLS IS-curve regression results indicate that a 1% increase in the growth rate of Government Expenditure is associated with a 0.28% decrease in the growth rate of Real GDP, and this result is not statistically significant at the 5% level. This suggests that government expenditure growth does not have a statistically significant contemporaneous effect on Real GDP within the same year, aligning with the visual patterns in Figure 1. Meanwhile, a 1% increase in the growth rate of Real OPEC prices is associated with a small (0.04%), statistically significant positive effect on Real GDP growth.
+      </p>
+
+      <figure class="article-figure">
+        <img src="LM_Framework.png" alt="Time series plot for LM framework monetary indicators and OPEC price growth" />
+        <figcaption>
+          <strong>Figure 2:</strong> Monetary policy and broad money (M3) dynamics alongside Real OPEC Price growth (FY 2000–2025). Generated in STATA.
+        </figcaption>
+      </figure>
+
+      <p>
+        In the 2SLS LM-curve regression, a 1% increase in the growth rate of the Real Repo Rate is associated with a 0.09% decrease in Real M3 growth. While the negative sign is consistent with LM curve theory, the estimate is not statistically significant at the 5% level. A 1% increase in the growth rate of Real OPEC prices is associated with a small (0.016%), statistically insignificant positive effect on Real M3 growth, indicating that neither Repo Rate changes nor OPEC prices are statistically strong predictors of annual M3 growth in this specification.
+      </p>
+
+      <h3>4.2 VARX Dynamics and Impulse Response Functions</h3>
+      <p>
+        The VARX model demonstrates significant overall explanatory power across all three equations and highlights two key fiscal findings:
+      </p>
+      <ul>
+        <li><strong>Pro-cyclical fiscal policy:</strong> Past Real GDP growth exerts a significant positive influence on the current growth rate of government expenditure, indicating that public spending accelerates when the economy performs well.</li>
+        <li><strong>Impulse response to a fiscal shock:</strong> As shown in Figure 3, a one-standard-deviation shock to government expenditure triggers an immediate, statistically significant negative response in Real GDP growth. This effect is short-lived and points toward a crowding-out effect where increased public spending does not stimulate aggregate output and may offset private-sector activity.</li>
+      </ul>
+
+      <figure class="article-figure">
+        <img src="GovExp_on_GDP.png" alt="Impulse response function showing the response of Real GDP growth to a fiscal shock" />
+        <figcaption>
+          <strong>Figure 3:</strong> VARX Impulse Response Function — Response of Real GDP growth (<code>pch_REALGDP</code>) to a one-standard-deviation shock in Real Government Expenditure growth (<code>pch_REALGOVEXP</code>) with 95% confidence interval. Generated in STATA.
+        </figcaption>
+      </figure>
+
+      <p>
+        On the monetary side, the VARX estimates reveal the following dynamics:
+      </p>
+      <ul>
+        <li><strong>Lagged interest-rate effects:</strong> Past changes in the Repo Rate have an immediate and statistically significant contractionary effect on current Real GDP growth, aligning with conventional theory where higher interest rates cool economic activity.</li>
+        <li><strong>Impulse response to a monetary shock:</strong> As shown in Figure 4, a one-standard-deviation shock to the Repo Rate initially produces a negative but statistically insignificant response in Real GDP growth, turning positive around the fourth period and suggesting delayed, weak transmission at annual frequency.</li>
+      </ul>
+
+      <figure class="article-figure">
+        <img src="Repo_on_GDP.png" alt="Impulse response function showing the response of Real GDP growth to a monetary shock" />
+        <figcaption>
+          <strong>Figure 4:</strong> VARX Impulse Response Function — Response of Real GDP growth (<code>pch_REALGDP</code>) to a one-standard-deviation shock in Real Repo Rate growth (<code>pch_REALREPO</code>) with 95% confidence interval. Generated in STATA.
+        </figcaption>
+      </figure>
+
+      <h2>5. Conclusion and Policy Implications</h2>
+      <p>
+        Because our model relies on annual data for core macroeconomic variables, it cannot capture high-frequency quarterly or monthly reactions to policy interventions. Within that annual window, however, the empirical results suggest that the dynamic effects of conventional fiscal and monetary policy are statistically weak in the short to medium run:
+      </p>
+      <ul>
+        <li><strong>Limits of aggregate fiscal stimulus:</strong> A shock to Real Government Expenditure does not generate a statistically positive response in Real GDP growth, and the negative short-run coefficient indicates that a simple Keynesian multiplier mechanism is not a reliable driver of immediate growth in the Indian context.</li>
+        <li><strong>Weak monetary pass-through:</strong> Shocks to the Real Repo Rate fail to generate a robust, statistically significant dynamic output response, pointing to slow or incomplete monetary transmission that limits the central bank’s ability to fine-tune activity solely through policy-rate adjustments.</li>
+        <li><strong>Case for structural and supply-side reforms:</strong> Because conventional demand-management levers show limited potency at annual frequency, sustainable growth depends more heavily on structural and supply-side reforms—shifting focus from the volume of public spending to the quality and efficiency of capital outlays, while strengthening banking-sector balance sheets and economic formalisation so interest-rate changes pass through effectively to borrowers.</li>
+      </ul>
+
+      <h2>References</h2>
+      <ol>
+        <li>Hicks, J. R. (1937). Mr. Keynes and the “classics”: A suggested interpretation. <em>Econometrica</em>, 5(2), 147–159.</li>
+        <li>Keynes, J. M. (1936). <em>The General Theory of Employment, Interest and Money</em>. Macmillan.</li>
+        <li>Sims, C. A. (1980). Macroeconomics and reality. <em>Econometrica</em>, 48(1), 1–48.</li>
+      </ol>
+    </article>
+
+    <footer>
+      <p>Srijayalakshmi Venkatesh (Srija)</p>
+    </footer>
+  </div>
+</body>
+</html>
