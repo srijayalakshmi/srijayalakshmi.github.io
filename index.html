@@ -136,12 +136,6 @@
       text-decoration: underline;
     }
 
-    .action-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-    }
-
     .cv-btn {
       display: inline-block;
       width: 100%;
@@ -151,7 +145,7 @@
       color: #ffffff;
       text-decoration: none;
       border-radius: 6px;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       font-weight: 500;
     }
 
@@ -159,20 +153,9 @@
       background: var(--accent);
     }
 
-    .cv-btn-secondary {
-      background: #ffffff;
-      color: var(--heading);
-      border: 1px solid var(--border);
-    }
-
-    .cv-btn-secondary:hover {
-      background: #f1f5f9;
-      color: var(--heading);
-    }
-
     /* Right content column */
     .content section {
-      margin-bottom: 2.1rem;
+      margin-bottom: 2rem;
     }
 
     h2 {
@@ -196,36 +179,26 @@
       margin-bottom: 0.55rem;
     }
 
-    /* View-only CV frame */
-    .cv-viewer-box {
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: var(--surface);
-      padding: 1rem;
+    ul.work-list {
+      margin: 0;
+      padding-left: 1.25rem;
     }
 
-    .cv-frame {
-      width: 100%;
-      height: 640px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      background: #ffffff;
-      display: block;
+    ul.work-list li {
+      margin-bottom: 0.6rem;
     }
 
-    .cv-note {
-      margin: 0.75rem 0 0;
-      font-size: 0.9rem;
+    .meta {
       color: var(--muted);
+      font-size: 0.92rem;
     }
 
-    .cv-note a {
+    a.inline-link {
       color: var(--accent);
-      font-weight: 500;
       text-underline-offset: 3px;
     }
 
-    .cv-note a:hover {
+    a.inline-link:hover {
       color: var(--heading);
     }
 
@@ -247,10 +220,6 @@
         max-width: 240px;
         aspect-ratio: 1 / 1;
       }
-
-      .cv-frame {
-        height: 460px;
-      }
     }
   </style>
 </head>
@@ -260,28 +229,27 @@
       <a class="brand" href="index.html">Srijayalakshmi Venkatesh</a>
       <nav class="topnav" aria-label="Primary navigation">
         <a class="active" href="index.html">Home</a>
-        <a href="#cv-view">CV</a>
+        <a href="cv.html">CV</a>
         <a href="research.html">Research &amp; Articles</a>
         <a href="projects.html">Projects &amp; Code</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </header>
 
     <div class="layout">
       <aside class="sidebar" aria-label="Profile and personal details">
-        <img class="profile-photo" src="files/Srija.jpg" alt="Portrait of Srijayalakshmi Venkatesh (Srija)" />
+        <img class="profile-photo" src="Srija.jpg" alt="Portrait of Srijayalakshmi Venkatesh (Srija)" />
         <h1 class="sidebar-name">Srijayalakshmi Venkatesh (Srija)</h1>
         <p class="sidebar-role">M.S. in Economics<br />Ahmedabad University</p>
 
         <ul class="personal-details">
           <li><strong>Academic:</strong> <a href="mailto:srijayalakshmi.v@ahduni.edu.in">srijayalakshmi.v@ahduni.edu.in</a></li>
           <li><strong>Personal:</strong> <a href="mailto:srijayalakshmi.venkatesh@gmail.com">srijayalakshmi.venkatesh@gmail.com</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/srijayalakshmi" target="_blank" rel="noopener noreferrer">github.com/srijayalakshmi</a></li>
           <li><strong>Site:</strong> <a href="https://srijayalakshmi.github.io/">srijayalakshmi.github.io</a></li>
         </ul>
 
-        <div class="action-stack">
-          <a class="cv-btn" href="#cv-view">View CV</a>
-          <a class="cv-btn cv-btn-secondary" href="mailto:srijayalakshmi.v@ahduni.edu.in?subject=Request%20for%20CV%20%E2%80%94%20Srijayalakshmi%20Venkatesh">Mail to Request CV</a>
-        </div>
+        <a class="cv-btn" href="files/Srijayalakshmi_CV.pdf">Download CV (PDF)</a>
       </aside>
 
       <main class="content">
@@ -307,22 +275,22 @@
           </ol>
         </section>
 
-        <section id="cv-view">
-          <h2>Curriculum Vitae (View Only)</h2>
-          <div class="cv-viewer-box">
-            <iframe
-              class="cv-frame"
-              src="files/Srijayalakshmi_CV.pdf#toolbar=0&navpanes=0&scrollbar=1"
-              title="Curriculum Vitae of Srijayalakshmi Venkatesh (Srija)"
-              oncontextmenu="return false;"
-            ></iframe>
-            <p class="cv-note">
-              Direct downloads are disabled on the page. Please
-              <a href="mailto:srijayalakshmi.v@ahduni.edu.in?subject=Request%20for%20CV%20%E2%80%94%20Srijayalakshmi%20Venkatesh">email me</a>
-              (or <a href="mailto:srijayalakshmi.venkatesh@gmail.com?subject=Request%20for%20CV%20%E2%80%94%20Srijayalakshmi%20Venkatesh">personal email</a>)
-              to request a copy of my CV.
-            </p>
-          </div>
+        <section id="selected-work">
+          <h2>Selected Work</h2>
+          <ul class="work-list">
+            <li>
+              <strong>Research Project / Article Title 1</strong>
+              <span class="meta">— Brief note on empirical question, dataset, and key takeaway.</span><br />
+              <a class="inline-link" href="research.html">Read Summary</a> ·
+              <a class="inline-link" href="https://github.com/srijayalakshmi/repo-1" target="_blank" rel="noopener noreferrer">GitHub Code</a>
+            </li>
+            <li>
+              <strong>Research Project / Article Title 2</strong>
+              <span class="meta">— Brief note on empirical question, dataset, and key takeaway.</span><br />
+              <a class="inline-link" href="research.html">Read Summary</a> ·
+              <a class="inline-link" href="https://github.com/srijayalakshmi/repo-2" target="_blank" rel="noopener noreferrer">GitHub Code</a>
+            </li>
+          </ul>
         </section>
       </main>
     </div>
