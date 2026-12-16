@@ -1,1 +1,0 @@
-# srijayalakshmi.github.io
