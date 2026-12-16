@@ -74,21 +74,58 @@
     }
 
     h1 {
-      margin: 0 0 1rem;
+      margin: 0 0 0.45rem;
       font-size: 1.75rem;
       color: var(--heading);
     }
 
-    .notice-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1.5rem;
+    .intro {
+      margin: 0 0 2rem;
       color: var(--muted);
     }
 
-    .notice-card p {
-      margin: 0;
+    .research-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .research-title {
+      margin: 0 0 0.35rem;
+      font-size: 1.18rem;
+      line-height: 1.35;
+      color: var(--heading);
+    }
+
+    .research-meta {
+      margin: 0 0 0.85rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .research-card p.abstract-text {
+      margin: 0 0 0.95rem;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .research-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.92rem;
+    }
+
+    .research-links a {
+      color: var(--accent);
+      font-weight: 500;
+      text-underline-offset: 3px;
+    }
+
+    .research-links a:hover {
+      color: var(--heading);
     }
 
     footer {
@@ -113,9 +150,20 @@
 
     <main>
       <h1>Research & Articles</h1>
-      <div class="notice-card">
-        <p>Coming soon.</p>
-      </div>
+      <p class="intro">
+        Working papers, empirical research, and policy articles.
+      </p>
+
+      <article class="research-card">
+        <h2 class="research-title">Do firms' cost expectations shape workers' job trajectories? Evidence from India</h2>
+        <div class="research-meta">Working Paper · Summer Internship Project (SIP 2026)</div>
+        <p class="abstract-text">
+          When firms expect costs to rise, or can't tell whether they will, who ends up bearing the adjustment? This project studies whether firms' expectations about future costs and inflation are linked to the job trajectories of Indian workers: moves between formal and informal work, shifts in occupation, job loss, and switches between industries. It separates the effect of what firms expect from what has already happened to prices, output and credit in their industry.
+        </p>
+        <div class="research-links">
+          <a href="articles/research/SIP%202026/SIP-article.html">Read Project Note</a>
+        </div>
+      </article>
     </main>
 
     <footer>
