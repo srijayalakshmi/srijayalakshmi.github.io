@@ -1,0 +1,27 @@
+\begin{table}[H]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Sensitivity: Manufacturing BIES Expectations Without Industry Linear Trends\label{tab:bies_notrends}}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l*{4}{c}}
+\toprule
+                    &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}\\
+                    &\multicolumn{1}{c}{Contract Down}&\multicolumn{1}{c}{Skill Down}&\multicolumn{1}{c}{NIC Switch}&\multicolumn{1}{c}{Job Loss}\\
+\midrule
+L1. IIMA BIES Forward Cost Expectation (\%)&     -0.0394\sym{***}&     -0.0184\sym{**} &     -0.0703\sym{***}&     -0.0170\sym{***}\\
+                    &    (0.0065)         &    (0.0059)         &    (0.0143)         &    (0.0030)         \\
+\addlinespace
+L1. IIMA BIES Cost Expectation Dispersion (SD)&      0.0605\sym{**} &     -0.0277         &      0.3416\sym{***}&      0.0314\sym{***}\\
+                    &    (0.0228)         &    (0.0257)         &    (0.0526)         &    (0.0057)         \\
+\addlinespace
+L1. Consumer Price Inflation (CPI YoY \%)&      0.0055\sym{**} &      0.0038         &      0.0483\sym{***}&      0.0012\sym{**} \\
+                    &    (0.0020)         &    (0.0023)         &    (0.0030)         &    (0.0004)         \\
+\midrule
+Observations        &      79,956         &      77,933         &      77,334         &      79,956         \\
+Within R2           &      0.0796         &      0.0014         &      0.0306         &      0.1036         \\
+\bottomrule
+\multicolumn{5}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{5}{l}{\footnotesize Same specification as Table 3 except 2-digit NIC linear trends are omitted. Weighted using wgt\_norm.}\\
+\multicolumn{5}{l}{\footnotesize \sym{*} \(p<0.10\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}%
+}
+\end{table}

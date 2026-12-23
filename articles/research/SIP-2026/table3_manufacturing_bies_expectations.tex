@@ -1,0 +1,29 @@
+\begin{table}[H]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{IIMA Misra Centre BIES Cost Expectations, Dispersion, and Manufacturing Worker Mobility\label{tab:bies_manuf}}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l*{6}{c}}
+\toprule
+                    &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}&\multicolumn{1}{c}{(6)}\\
+                    &\multicolumn{1}{c}{Contract Up}&\multicolumn{1}{c}{Contract Down}&\multicolumn{1}{c}{Skill Up}&\multicolumn{1}{c}{Skill Down}&\multicolumn{1}{c}{NIC Switch}&\multicolumn{1}{c}{Job Loss}\\
+\midrule
+L1. IIMA BIES Forward Cost Expectation (\%)&     -0.0083         &     -0.0510\sym{***}&     -0.0428\sym{***}&     -0.0239\sym{***}&     -0.1519\sym{***}&     -0.0195\sym{***}\\
+                    &    (0.0057)         &    (0.0085)         &    (0.0073)         &    (0.0063)         &    (0.0120)         &    (0.0035)         \\
+\addlinespace
+L1. IIMA BIES Cost Expectation Dispersion (SD)&     -0.0354         &     -0.0029         &     -0.0252         &     -0.0610\sym{*}  &     -0.0912         &      0.0177\sym{***}\\
+                    &    (0.0195)         &    (0.0159)         &    (0.0369)         &    (0.0278)         &    (0.0613)         &    (0.0046)         \\
+\addlinespace
+L1. Consumer Price Inflation (CPI YoY \%)&     -0.0046\sym{**} &     -0.0071\sym{***}&      0.0017         &     -0.0029         &     -0.0410\sym{***}&     -0.0016\sym{*}  \\
+                    &    (0.0016)         &    (0.0016)         &    (0.0059)         &    (0.0031)         &    (0.0038)         &    (0.0008)         \\
+\midrule
+Observations        &      79,956         &      79,956         &      77,933         &      77,933         &      77,334         &      79,956         \\
+Within R2           &      0.0043         &      0.0818         &      0.0035         &      0.0016         &      0.0211         &      0.1037         \\
+\bottomrule
+\multicolumn{7}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{7}{l}{\footnotesize Sample restricted to workers employed in Manufacturing (NIC 10--33) at t-1 in IIMA Misra Centre BIES-covered waves.}\\
+\multicolumn{7}{l}{\footnotesize Controls for realised CPI Inflation and predetermined worker covariates. Weighted using wgt\_norm.}\\
+\multicolumn{7}{l}{\footnotesize Absorbs Individual FE, State FE, Wave-of-Year Seasonal FE, and 2-digit Manufacturing NIC trends. Two-way clustered SEs.}\\
+\multicolumn{7}{l}{\footnotesize \sym{*} \(p<0.10\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}%
+}
+\end{table}

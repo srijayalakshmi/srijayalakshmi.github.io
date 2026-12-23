@@ -1,0 +1,39 @@
+\begin{table}[H]\centering
+\def\sym#1{\ifmmode^{#1}\else\(^{#1}\)\fi}
+\caption{Robustness \& Falsification Checks: Downward Contract Mobility\label{tab:robustness}}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l*{7}{c}}
+\toprule
+                    &\multicolumn{1}{c}{(1)}&\multicolumn{1}{c}{(2)}&\multicolumn{1}{c}{(3)}&\multicolumn{1}{c}{(4)}&\multicolumn{1}{c}{(5)}&\multicolumn{1}{c}{(6)}&\multicolumn{1}{c}{(7)}\\
+                    &\multicolumn{1}{c}{Baseline}&\multicolumn{1}{c}{Unweighted}&\multicolumn{1}{c}{Full Controls}&\multicolumn{1}{c}{Fwd vs Bwd}&\multicolumn{1}{c}{Lead Placebo}&\multicolumn{1}{c}{Tenure 6+}&\multicolumn{1}{c}{Manuf vs Non-Manuf}\\
+\midrule
+L1. IIMA BIES Forward Cost Expectation (\%)&     -0.0510\sym{***}&     -0.0517\sym{***}&     -0.0506\sym{***}&     -0.0531\sym{***}&     -0.0535\sym{***}&     -0.0430\sym{***}&                     \\
+                    &    (0.0085)         &    (0.0106)         &    (0.0084)         &    (0.0084)         &    (0.0098)         &    (0.0075)         &                     \\
+\addlinespace
+L1. IIMA BIES Cost Expectation Dispersion (SD)&     -0.0029         &      0.0046         &     -0.0044         &     -0.0052         &      0.0204         &     -0.0062         &                     \\
+                    &    (0.0159)         &    (0.0166)         &    (0.0152)         &    (0.0164)         &    (0.0180)         &    (0.0176)         &                     \\
+\addlinespace
+L1. IIMA BIES Backward Cost Perception (\%)&                     &                     &                     &      0.0029         &                     &                     &                     \\
+                    &                     &                     &                     &    (0.0037)         &                     &                     &                     \\
+\addlinespace
+F1. Lead IIMA BIES forward cost expectation (\%) --- placebo&                     &                     &                     &                     &      0.0154\sym{**} &                     &                     \\
+                    &                     &                     &                     &                     &    (0.0055)         &                     &                     \\
+\addlinespace
+L1. Employed in Manufacturing (NIC 10-33) $\times$ L1. IIMA BIES Forward Cost Expectation (\%)&                     &                     &                     &                     &                     &                     &     -0.0217\sym{***}\\
+                    &                     &                     &                     &                     &                     &                     &    (0.0075)         \\
+\addlinespace
+L1. Employed in Manufacturing (NIC 10-33) $\times$ L1. IIMA BIES Cost Expectation Dispersion (SD)&                     &                     &                     &                     &                     &                     &      0.0457\sym{**} \\
+                    &                     &                     &                     &                     &                     &                     &    (0.0169)         \\
+\midrule
+Observations        &      79,956         &      79,956         &      79,864         &      79,956         &      54,042         &      62,504         &     900,318         \\
+Within R2           &      0.0818         &      0.0801         &      0.0862         &      0.0818         &      0.0851         &      0.0869         &      0.0446         \\
+\bottomrule
+\multicolumn{8}{l}{\footnotesize Standard errors in parentheses}\\
+\multicolumn{8}{l}{\footnotesize Dependent variable: WORK\_DOWNWARD\_MOB across all columns.}\\
+\multicolumn{8}{l}{\footnotesize Col (1) weighted baseline (wgt\_norm); Col (2) unweighted; Col (3) adds L1 bank, mobile, health ins., credit, and PF controls;}\\
+\multicolumn{8}{l}{\footnotesize Col (4) adds backward cost perception (L1\_q3); Col (5) adds 1-wave future lead (F1\_q4);}\\
+\multicolumn{8}{l}{\footnotesize Col (6) restricts to individuals observed in at least 6 waves; Col (7) estimates cross-sector DiD with State x Wave FE.}\\
+\multicolumn{8}{l}{\footnotesize \sym{*} \(p<0.10\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\)}\\
+\end{tabular}%
+}
+\end{table}
