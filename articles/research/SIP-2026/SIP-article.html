@@ -197,14 +197,6 @@
       font-size: 0.95rem;
     }
 
-    caption a.file-tag {
-      font-weight: 400;
-      font-size: 0.82rem;
-      color: var(--accent);
-      margin-left: 0.45rem;
-      text-underline-offset: 2px;
-    }
-
     th, td {
       padding: 0.45rem 0.55rem;
       border-bottom: 1px solid var(--border);
@@ -416,7 +408,6 @@
         Two features of the design should be stated plainly: BIES and CPHS are not linked at the firm–worker level, so expectations reflect manufacturing firms in general rather than a worker's own employer; and BIES varies only by wave, leaving about a dozen independent time-series observations behind the expectation coefficients. All specifications control for age, age squared, years of schooling, marital status, urban residence, lagged real individual income, lagged real income of other household members, and lagged non-labour income share. Standard errors are two-way clustered by individual and by two-digit industry at $t-1$.
       </p>
 
-      <!-- FIGURE 1: Fig1_Macro_And_BIES_Expectations.png -->
       <figure class="article-figure">
         <img src="Fig1_Macro_And_BIES_Expectations.png" alt="Macroeconomic Environment and Firm Inflation Expectations (2022-2026)" />
         <figcaption>
@@ -424,13 +415,9 @@
         </figcaption>
       </figure>
 
-      <!-- TABLE 2: table1a_descriptive_stats_full.tex -->
       <div class="table-wrap">
         <table>
-          <caption>
-            Table 2: Summary Statistics — Full Consecutive-Wave Panel Sample
-            <a class="file-tag" href="table1a_descriptive_stats_full.tex" download>[.tex]</a>
-          </caption>
+          <caption>Table 2: Summary Statistics — Full Consecutive-Wave Panel Sample</caption>
           <thead>
             <tr>
               <th>Variable</th>
@@ -469,16 +456,12 @@
             <tr><td>CPI All Items YoY %</td><td>4.555</td><td>1.842</td><td>0.78</td><td>6.94</td><td>1,174,008</td></tr>
           </tbody>
         </table>
-        <p class="table-note">Weighted using within-wave normalised survey weights (<code>wgt_norm</code>, mean = 1 per wave). Restricted to age 15+ consecutive person-wave observations ($t-1, t$). Source table: <code>table1a_descriptive_stats_full.tex</code>.</p>
+        <p class="table-note">Weighted using within-wave normalised survey weights (<code>wgt_norm</code>, mean = 1 per wave). Restricted to age 15+ consecutive person-wave observations ($t-1, t$).</p>
       </div>
 
-      <!-- TABLE 3: table1b_descriptive_stats_bies_manuf.tex -->
       <div class="table-wrap">
         <table>
-          <caption>
-            Table 3: Summary Statistics — Manufacturing Workers in IIMA BIES-Covered Waves
-            <a class="file-tag" href="table1b_descriptive_stats_bies_manuf.tex" download>[.tex]</a>
-          </caption>
+          <caption>Table 3: Summary Statistics — Manufacturing Workers in IIMA BIES-Covered Waves</caption>
           <thead>
             <tr>
               <th>Variable</th>
@@ -505,10 +488,9 @@
             <tr><td>=1 if exited employment (1–3) to Unemployed/OOWF (4–5)</td><td>0.034</td><td>0.182</td><td>0.00</td><td>1.00</td><td>100,149</td></tr>
           </tbody>
         </table>
-        <p class="table-note">Sample restricted to workers aged 15+ employed in manufacturing (NIC 10–33) at $t-1$ in waves with non-missing lagged IIMA Misra Centre BIES data. Weighted using <code>wgt_norm</code>. Source table: <code>table1b_descriptive_stats_bies_manuf.tex</code>.</p>
+        <p class="table-note">Sample restricted to workers aged 15+ employed in manufacturing (NIC 10–33) at $t-1$ in waves with non-missing lagged IIMA Misra Centre BIES data. Weighted using <code>wgt_norm</code>.</p>
       </div>
 
-      <!-- FIGURE 2: Fig2_Baseline_Labour_Composition.png -->
       <figure class="article-figure">
         <img src="Fig2_Baseline_Labour_Composition.png" alt="Labour Force Composition Across Formality Tiers (Waves 25-37)" />
         <figcaption>
@@ -516,7 +498,6 @@
         </figcaption>
       </figure>
 
-      <!-- FIGURE 3: Fig3_Mobility_Rates_Over_Time.png -->
       <figure class="article-figure">
         <img src="Fig3_Mobility_Rates_Over_Time.png" alt="Wave-to-Wave Labour Mobility and Industry Switching Rates" />
         <figcaption>
@@ -527,7 +508,6 @@
       <h2>5. Results</h2>
 
       <h3>5.1 Raw Association Between Expectations and Mobility</h3>
-      <!-- FIGURE 4: Fig4_BIES_vs_Manuf_Mobility_Binned.png -->
       <figure class="article-figure">
         <img src="Fig4_BIES_vs_Manuf_Mobility_Binned.png" alt="IIMA BIES Cost Expectations, Dispersion, and Manufacturing Mobility" />
         <figcaption>
@@ -536,13 +516,9 @@
       </figure>
 
       <h3>5.2 Realised Shocks and Mobility (H1 — Design A)</h3>
-      <!-- TABLE 4: table2_main_industry_macro_twfe.tex -->
       <div class="table-wrap">
         <table>
-          <caption>
-            Table 4: Industry-Matched Macroeconomic Shocks and Worker Mobility (All Sectors)
-            <a class="file-tag" href="table2_main_industry_macro_twfe.tex" download>[.tex]</a>
-          </caption>
+          <caption>Table 4: Industry-Matched Macroeconomic Shocks and Worker Mobility (All Sectors)</caption>
           <thead>
             <tr>
               <th>Variable</th>
@@ -567,17 +543,13 @@
             <tr><td><strong>Within R<sup>2</sup></strong></td><td>0.0084</td><td>0.0821</td><td>0.0092</td><td>0.0086</td><td>0.0116</td><td>0.1103</td></tr>
           </tbody>
         </table>
-        <p class="table-note">Standard errors in parentheses. All models include Individual FE, State FE, Wave-of-Year Seasonal FE, and 2-digit NIC linear trends. Weighted by within-wave normalised weights (<code>wgt_norm</code>); SEs two-way clustered by Individual and L1 2-digit NIC. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$. Source table: <code>table2_main_industry_macro_twfe.tex</code>.</p>
+        <p class="table-note">Standard errors in parentheses. All models include Individual FE, State FE, Wave-of-Year Seasonal FE, and 2-digit NIC linear trends. Weighted by within-wave normalised weights (<code>wgt_norm</code>); SEs two-way clustered by Individual and L1 2-digit NIC. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$.</p>
       </div>
 
       <h3>5.3 Firm Expectations and Manufacturing Mobility (H2 — Design B)</h3>
-      <!-- TABLE 5: table3_manufacturing_bies_expectations.tex -->
       <div class="table-wrap">
         <table>
-          <caption>
-            Table 5: IIMA Misra Centre BIES Cost Expectations, Dispersion, and Manufacturing Worker Mobility
-            <a class="file-tag" href="table3_manufacturing_bies_expectations.tex" download>[.tex]</a>
-          </caption>
+          <caption>Table 5: IIMA Misra Centre BIES Cost Expectations, Dispersion, and Manufacturing Worker Mobility</caption>
           <thead>
             <tr>
               <th>Variable</th>
@@ -597,11 +569,10 @@
             <tr><td><strong>Within R<sup>2</sup></strong></td><td>0.0043</td><td>0.0818</td><td>0.0035</td><td>0.0016</td><td>0.0211</td><td>0.1037</td></tr>
           </tbody>
         </table>
-        <p class="table-note">Standard errors in parentheses. Sample restricted to workers employed in Manufacturing (NIC 10–33) at $t-1$. Controls for realised CPI inflation and predetermined worker covariates. Absorbs Individual FE, State FE, Wave-of-Year Seasonal FE, and 2-digit Manufacturing NIC trends. Two-way clustered SEs. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$. Source table: <code>table3_manufacturing_bies_expectations.tex</code> (alternative specification without trends: <a href="table3b_manufacturing_bies_notrends.tex" download><code>table3b_manufacturing_bies_notrends.tex</code></a>).</p>
+        <p class="table-note">Standard errors in parentheses. Sample restricted to workers employed in Manufacturing (NIC 10–33) at $t-1$. Controls for realised CPI inflation and predetermined worker covariates. Absorbs Individual FE, State FE, Wave-of-Year Seasonal FE, and 2-digit Manufacturing NIC trends. Two-way clustered SEs. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$.</p>
       </div>
 
       <h3>5.4 Who Bears the Adjustment? (H3 — Design C)</h3>
-      <!-- FIGURE 5: Fig5_Contract_Vulnerability_DiD_Trends.png -->
       <figure class="article-figure">
         <img src="Fig5_Contract_Vulnerability_DiD_Trends.png" alt="Downward Mobility by Prior Contract Status and Expectation Regime" />
         <figcaption>
@@ -609,13 +580,9 @@
         </figcaption>
       </figure>
 
-      <!-- TABLE 6: table4_continuous_did_vulnerability.tex -->
       <div class="table-wrap">
         <table>
-          <caption>
-            Table 6: Continuous-Treatment DiD — Manufacturing Contract Vulnerability and IIMA BIES Expectations
-            <a class="file-tag" href="table4_continuous_did_vulnerability.tex" download>[.tex]</a>
-          </caption>
+          <caption>Table 6: Continuous-Treatment DiD — Manufacturing Contract Vulnerability and IIMA BIES Expectations</caption>
           <thead>
             <tr>
               <th>Variable</th>
@@ -636,17 +603,13 @@
             <tr><td><strong>Within R<sup>2</sup></strong></td><td>0.1063</td><td>0.0017</td><td>0.0199</td><td>0.1107</td><td>0.1828</td><td>0.0034</td></tr>
           </tbody>
         </table>
-        <p class="table-note">Standard errors in parentheses. Coefficients are relative to Formal salaried workers (<code>L.WORK_CATEGORY = 1</code>) in Manufacturing (NIC 10–33). Casualisation is structurally zero for Informal (cat 3) and Formalisation for Formal (cat 1). Absorbs Individual FE, State × Wave FE, and 2-digit NIC trends. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$. Source table: <code>table4_continuous_did_vulnerability.tex</code>.</p>
+        <p class="table-note">Standard errors in parentheses. Coefficients are relative to Formal salaried workers (<code>L.WORK_CATEGORY = 1</code>) in Manufacturing (NIC 10–33). Casualisation is structurally zero for Informal (cat 3) and Formalisation for Formal (cat 1). Absorbs Individual FE, State × Wave FE, and 2-digit NIC trends. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$.</p>
       </div>
 
       <h3>5.5 Falsification and Robustness (H4)</h3>
-      <!-- TABLE 7: table5_robustness_checks.tex -->
       <div class="table-wrap">
         <table>
-          <caption>
-            Table 7: Robustness & Falsification Checks — Downward Contract Mobility
-            <a class="file-tag" href="table5_robustness_checks.tex" download>[.tex]</a>
-          </caption>
+          <caption>Table 7: Robustness & Falsification Checks — Downward Contract Mobility</caption>
           <thead>
             <tr>
               <th>Variable</th>
@@ -670,10 +633,9 @@
             <tr><td><strong>Within R<sup>2</sup></strong></td><td>0.0818</td><td>0.0801</td><td>0.0862</td><td>0.0818</td><td>0.0869</td><td>0.0851</td><td>0.0446</td></tr>
           </tbody>
         </table>
-        <p class="table-note">Standard errors in parentheses. Dependent variable: <code>WORK_DOWNWARD_MOB</code> across all columns. Col (1) weighted baseline; Col (2) unweighted; Col (3) adds L1 bank, mobile, health ins., credit, and PF controls; Col (4) adds backward cost perception (L1 Q3); Col (5) adds 1-wave future lead (F1 Q4); Col (6) restricts to individuals observed in at least 6 waves; Col (7) cross-sector DiD with State × Wave FE. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$. Source table: <code>table5_robustness_checks.tex</code>.</p>
+        <p class="table-note">Standard errors in parentheses. Dependent variable: <code>WORK_DOWNWARD_MOB</code> across all columns. Col (1) weighted baseline; Col (2) unweighted; Col (3) adds L1 bank, mobile, health ins., credit, and PF controls; Col (4) adds backward cost perception (L1 Q3); Col (5) adds 1-wave future lead (F1 Q4); Col (6) restricts to individuals observed in at least 6 waves; Col (7) cross-sector DiD with State × Wave FE. * $p < 0.10$, ** $p < 0.05$, *** $p < 0.01$.</p>
       </div>
 
-      <!-- FIGURE 6: Fig6_Manuf_vs_NonManuf_Placebo_Trends.png -->
       <figure class="article-figure">
         <img src="Fig6_Manuf_vs_NonManuf_Placebo_Trends.png" alt="Downward Contractual Mobility — Manufacturing vs. Non-Manufacturing" />
         <figcaption>
@@ -730,19 +692,10 @@
         Regression estimates do not support a simple cost-push or expectations-driven mechanism. Higher forward cost expectations in manufacturing are associated with lower mobility across nearly every margin, though a significant one-wave lead placebo suggests this likely reflects aggregate time-series dynamics rather than a causal forward-looking response. The most consistent finding with a clear economic interpretation is that higher expectation dispersion is associated with higher job loss in manufacturing (0.018, $p < 0.01$) and, relative to formal salaried workers, with greater contractual casualisation (0.110, $p < 0.05$) and task downgrading (0.105, $p < 0.05$) among the self-employed.
       </p>
 
-      <h2>Replication & Source Tables (.tex)</h2>
+      <h2>Replication & Code</h2>
       <p>
-        The complete Stata pipeline, replication package, and working paper source files are hosted in the GitHub repository: <a href="https://github.com/srijayalakshmi/srija_summer_project_2026" target="_blank" rel="noopener noreferrer">github.com/srijayalakshmi/srija_summer_project_2026</a>. Direct links to the individual LaTeX table exports stored in this folder:
+        The complete Stata pipeline, replication scripts, and LaTeX source tables are available in the project repository: <a href="https://github.com/srijayalakshmi/srija_summer_project_2026" target="_blank" rel="noopener noreferrer">github.com/srijayalakshmi/srija_summer_project_2026</a>.
       </p>
-      <ul>
-        <li><a href="table1a_descriptive_stats_full.tex" download><code>table1a_descriptive_stats_full.tex</code></a> — Summary statistics (full panel)</li>
-        <li><a href="table1b_descriptive_stats_bies_manuf.tex" download><code>table1b_descriptive_stats_bies_manuf.tex</code></a> — Summary statistics (manufacturing sub-sample)</li>
-        <li><a href="table2_main_industry_macro_twfe.tex" download><code>table2_main_industry_macro_twfe.tex</code></a> — Design A (economy-wide realised shocks)</li>
-        <li><a href="table3_manufacturing_bies_expectations.tex" download><code>table3_manufacturing_bies_expectations.tex</code></a> — Design B (manufacturing expectations, with trends)</li>
-        <li><a href="table3b_manufacturing_bies_notrends.tex" download><code>table3b_manufacturing_bies_notrends.tex</code></a> — Design B robustness (without NIC linear trends)</li>
-        <li><a href="table4_continuous_did_vulnerability.tex" download><code>table4_continuous_did_vulnerability.tex</code></a> — Design C (continuous-treatment DiD)</li>
-        <li><a href="table5_robustness_checks.tex" download><code>table5_robustness_checks.tex</code></a> — Robustness & falsification checks</li>
-      </ul>
     </article>
 
     <footer>
